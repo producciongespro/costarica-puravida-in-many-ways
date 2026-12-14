@@ -21,6 +21,24 @@ export default function GlobalModals() {
 
   const { playSfx, playMusic } = useAudio();
 
+  // Close active global modals on Escape key
+  useEffect(() => {
+    if (!showCancelGameModal && !showPauseMenu) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        playSfx(39);
+        if (showCancelGameModal) {
+          setShowCancelGameModal(false);
+        } else if (showPauseMenu) {
+          setShowPauseMenu(false);
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [showCancelGameModal, showPauseMenu, playSfx, setShowCancelGameModal, setShowPauseMenu]);
+
   // Trigger victory music (track 26) and confetti when GameEndingModal opens
   useEffect(() => {
     if (showEndingModal) {
@@ -123,7 +141,7 @@ export default function GlobalModals() {
                 className="w-full flex items-center gap-4 px-4 py-2.5 rounded-2xl bg-sky-950/80 hover:bg-sky-800 border border-sky-300/40 transition"
               >
                 <img
-                  src={assetUrl('sprites/icono_creditos copy.png')}
+                  src={assetUrl('sprites/icono_creditos_copy.png')}
                   alt="Options"
                   className="w-10 h-10 object-contain"
                 />
@@ -150,35 +168,79 @@ export default function GlobalModals() {
         </div>
       )}
 
-      {/* 2. Cancel Minigame Confirmation Modal ("Panel Cancel Game" in level0) */}
+      {/* 2. Cancel Minigame Confirmation Modal ("Panel Cancel Game" in level0 — 1:1 Original Unity UI) */}
       {showCancelGameModal && (
-        <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="w-full max-w-md rounded-3xl border-4 border-sky-300 bg-[#2b6ca3] p-6 text-center shadow-2xl">
-            <h3 className="font-amaranth text-2xl sm:text-3xl font-bold text-white mb-6 drop-shadow">
-              Do you want to exit the current game?
-            </h3>
-            <div className="flex items-center justify-center gap-4">
-              <button
-                type="button"
-                onClick={() => {
-                  playSfx(38);
-                  returnToMap();
+        <div
+          className="fixed inset-0 z-50 flex flex-col items-center justify-center p-4 select-none"
+          style={{ backgroundColor: 'rgba(64, 148, 218, 0.62)' }}
+        >
+          <h3
+            className="font-sans text-3xl sm:text-5xl font-normal text-white text-center leading-tight mb-8 max-w-2xl"
+            style={{
+              textShadow:
+                '-1px -1px 0 rgba(0,0,0,0.45), 1px -1px 0 rgba(0,0,0,0.45), -1px 1px 0 rgba(0,0,0,0.45), 1px 1px 0 rgba(0,0,0,0.45)'
+            }}
+          >
+            Do you want to exit the
+            <br />
+            current game?
+          </h3>
+
+          <div
+            className="flex flex-col items-center gap-5"
+            style={{ width: '320px', maxWidth: '85vw' }}
+          >
+            <button
+              type="button"
+              onClick={() => {
+                playSfx(38);
+                returnToMap();
+              }}
+              className="w-full shadow-md transition-transform active:scale-95 hover:brightness-110"
+              style={{
+                padding: '4px',
+                borderRadius: '7px',
+                background:
+                  'linear-gradient(90deg, #e04f26 0% 8%, #f59e0b 8% 34%, #e04f26 34% 66%, #f59e0b 66% 92%, #e04f26 92% 100%)'
+              }}
+            >
+              <span
+                className="block w-full text-white font-sans text-2xl sm:text-3xl font-normal tracking-wide"
+                style={{
+                  backgroundColor: '#5e86b0',
+                  borderRadius: '4px',
+                  padding: '8px 0'
                 }}
-                className="px-7 py-2.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-lg shadow-lg transition"
               >
                 Yes
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  playSfx(39);
-                  setShowCancelGameModal(false);
+              </span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                playSfx(39);
+                setShowCancelGameModal(false);
+              }}
+              className="w-full shadow-md transition-transform active:scale-95 hover:brightness-110"
+              style={{
+                padding: '4px',
+                borderRadius: '7px',
+                background:
+                  'linear-gradient(90deg, #e04f26 0% 8%, #f59e0b 8% 34%, #e04f26 34% 66%, #f59e0b 66% 92%, #e04f26 92% 100%)'
+              }}
+            >
+              <span
+                className="block w-full text-white font-sans text-2xl sm:text-3xl font-normal tracking-wide"
+                style={{
+                  backgroundColor: '#5e86b0',
+                  borderRadius: '4px',
+                  padding: '8px 0'
                 }}
-                className="px-7 py-2.5 rounded-2xl bg-sky-900 hover:bg-sky-800 text-white font-bold text-lg border border-white/30 shadow-lg transition"
               >
                 No
-              </button>
-            </div>
+              </span>
+            </button>
           </div>
         </div>
       )}
@@ -195,7 +257,7 @@ export default function GlobalModals() {
             }}
           >
             <img
-              src={assetUrl('sprites/Logo Costa Rica Final Grande.png')}
+              src={assetUrl('sprites/Logo_Costa_Rica_Final_Grande.png')}
               alt="Costa Rica Pura Vida in Many Ways"
               className="w-48 sm:w-56 mx-auto mb-3 object-contain drop-shadow-lg"
             />

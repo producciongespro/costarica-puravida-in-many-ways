@@ -33,6 +33,8 @@ export function AudioProvider({ children }) {
 
   const musicAudioRef = useRef(null);
   const voiceAudioRef = useRef(null);
+  const voiceSeqIdRef = useRef(0);
+  const sfxVolumeRef = useRef(sfxVolume);
   const pendingMusicRef = useRef(null);
 
   useEffect(() => {
@@ -49,8 +51,12 @@ export function AudioProvider({ children }) {
 
   useEffect(() => {
     localStorage.setItem('CRPVMW_sfxEnabled', String(sfxEnabled));
-    if (!sfxEnabled && voiceAudioRef.current) {
-      voiceAudioRef.current.pause();
+    if (!sfxEnabled) {
+      voiceSeqIdRef.current += 1;
+      if (voiceAudioRef.current) {
+        voiceAudioRef.current.pause();
+        voiceAudioRef.current = null;
+      }
       setIsPlayingVoice(false);
     }
   }, [sfxEnabled]);
@@ -63,6 +69,7 @@ export function AudioProvider({ children }) {
   }, [musicVolume]);
 
   useEffect(() => {
+    sfxVolumeRef.current = sfxVolume;
     localStorage.setItem('CRPVMW_sfxVolume', String(sfxVolume));
     if (voiceAudioRef.current) {
       voiceAudioRef.current.volume = Math.max(0, Math.min(1, sfxVolume));
@@ -72,15 +79,18 @@ export function AudioProvider({ children }) {
   // Unlock audio playback on first user interaction
   useEffect(() => {
     const unlock = () => {
-      if (musicEnabled && musicAudioRef.current && musicAudioRef.current.paused && musicAudioRef.current.src) {
-        musicAudioRef.current.play().catch(() => {});
-      } else if (musicEnabled && pendingMusicRef.current) {
+      if (!musicEnabled) return;
+      const audio = musicAudioRef.current;
+      if (audio && !audio.paused) return;
+      if (audio && audio.paused && audio.src) {
+        audio.play().catch(() => {});
+      } else if (pendingMusicRef.current) {
         const { src, loop } = pendingMusicRef.current;
-        if (musicAudioRef.current) {
-          musicAudioRef.current.src = src;
-          musicAudioRef.current.loop = loop;
-          musicAudioRef.current.volume = Math.max(0, Math.min(1, musicVolume));
-          musicAudioRef.current.play().catch(() => {});
+        if (audio) {
+          audio.src = src;
+          audio.loop = loop;
+          audio.volume = Math.max(0, Math.min(1, musicVolume));
+          audio.play().catch(() => {});
         }
       }
     };
@@ -188,52 +198,82 @@ export function AudioProvider({ children }) {
   );
 
   const stopVoice = useCallback(() => {
+    voiceSeqIdRef.current += 1;
     if (voiceAudioRef.current) {
-      voiceAudioRef.current.pause();
-      voiceAudioRef.current.currentTime = 0;
+      const prev = voiceAudioRef.current;
       voiceAudioRef.current = null;
+      prev.pause();
+      try {
+        prev.currentTime = 0;
+      } catch {
+        // Ignore reset error when media is not yet ready
+      }
     }
     setIsPlayingVoice(false);
   }, []);
 
   const playVoice = useCallback(
-    (fileOrObj, onEndedCallback) => {
+    (fileOrArray, onEndedCallback) => {
       stopVoice();
-      if (!sfxEnabled || !fileOrObj) {
+      const seqId = voiceSeqIdRef.current;
+
+      const rawList = Array.isArray(fileOrArray) ? fileOrArray : [fileOrArray];
+      const files = rawList
+        .map((item) => {
+          if (typeof item === 'string') return item.trim();
+          if (item && typeof item === 'object' && typeof item.file === 'string') return item.file.trim();
+          return '';
+        })
+        .filter(Boolean);
+
+      if (!sfxEnabled || files.length === 0) {
         if (onEndedCallback) onEndedCallback();
         return null;
       }
-      const file = typeof fileOrObj === 'string' ? fileOrObj : fileOrObj.file;
-      if (!file) {
-        if (onEndedCallback) onEndedCallback();
-        return null;
-      }
 
-      try {
-        const voice = new Audio(assetUrl(file));
-        voice.volume = Math.max(0, Math.min(1, sfxVolume));
-        voiceAudioRef.current = voice;
-        setIsPlayingVoice(true);
-
-        const handleDone = () => {
-          if (voiceAudioRef.current === voice) {
-            setIsPlayingVoice(false);
-          }
-          if (onEndedCallback) onEndedCallback();
-        };
-
-        voice.addEventListener('ended', handleDone, { once: true });
-        voice.addEventListener('error', handleDone, { once: true });
-        voice.play().catch(() => {
+      const playAt = (idx) => {
+        if (voiceSeqIdRef.current !== seqId) return null;
+        if (idx >= files.length) {
+          voiceAudioRef.current = null;
           setIsPlayingVoice(false);
-        });
-        return voice;
-      } catch {
-        setIsPlayingVoice(false);
-        return null;
-      }
+          if (onEndedCallback) onEndedCallback();
+          return null;
+        }
+
+        try {
+          const voice = new Audio(assetUrl(files[idx]));
+          voice.volume = Math.max(0, Math.min(1, sfxVolumeRef.current));
+          voiceAudioRef.current = voice;
+          setIsPlayingVoice(true);
+
+          let settled = false;
+          const advance = () => {
+            if (settled) return;
+            settled = true;
+            if (voiceSeqIdRef.current !== seqId) return;
+            playAt(idx + 1);
+          };
+
+          voice.addEventListener('ended', advance, { once: true });
+          voice.addEventListener('error', advance, { once: true });
+          voice.play().catch(() => {
+            if (voiceSeqIdRef.current === seqId && voiceAudioRef.current === voice) {
+              voiceAudioRef.current = null;
+              setIsPlayingVoice(false);
+            }
+          });
+          return voice;
+        } catch {
+          if (voiceSeqIdRef.current === seqId) {
+            playAt(idx + 1);
+          }
+          return null;
+        }
+      };
+
+      return playAt(0);
     },
-    [sfxEnabled, sfxVolume, stopVoice]
+    [sfxEnabled, stopVoice]
   );
 
   const value = {

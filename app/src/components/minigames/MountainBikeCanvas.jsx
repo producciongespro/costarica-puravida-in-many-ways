@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState, useCallback } from 'react';
 import { assetUrl } from '../../utils/assetUrl';
+import { useGame } from '../../context/GameContext';
 
 const CANVAS_W = 960;
 const CANVAS_H = 540;
@@ -241,7 +242,14 @@ function createScenery() {
 
 const SCENERY = createScenery();
 
-export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
+export default function MountainBikeCanvas({
+  character,
+  onComplete,
+  playSfx,
+  isGameplayPaused: isPausedProp
+}) {
+  const { addCoins, isGameplayPaused: isPausedCtx } = useGame();
+  const isPaused = Boolean(isPausedProp || isPausedCtx);
   const canvasRef = useRef(null);
   const isLisa = String(character || '').toLowerCase() === 'lisa';
 
@@ -251,14 +259,23 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
   const [hudCoins, setHudCoins] = useState(0);
   const [hudTime, setHudTime] = useState(0);
   const [hudProgress, setHudProgress] = useState(0);
+  const [hudLives, setHudLives] = useState(3);
   const [finishStats, setFinishStats] = useState(null);
 
   const phaseRef = useRef(phase);
   phaseRef.current = phase;
   const doneRef = useRef(false);
+  const pausedRef = useRef(false);
+  pausedRef.current = isPaused;
 
   // Input state
   const keysRef = useRef({ left: false, right: false, jump: false });
+
+  useEffect(() => {
+    if (isPaused) {
+      keysRef.current = { left: false, right: false, jump: false };
+    }
+  }, [isPaused]);
 
   // Sprite images cache
   const spritesRef = useRef({ bikeFrames: [], coinImg: null });
@@ -278,6 +295,7 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
     elapsed: 0,
     coinsCollected: 0,
     coins: createInitialCoins(),
+    lives: 3,
     particles: [],
     sparkles: [],
     lastSafeX: 260,
@@ -323,6 +341,7 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
     setHudCoins(0);
     setHudTime(0);
     setHudProgress(0);
+    setHudLives(3);
     worldRef.current = {
       px: 260,
       py: 400,
@@ -337,6 +356,7 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
       elapsed: 0,
       coinsCollected: 0,
       coins: createInitialCoins(),
+      lives: 3,
       particles: [],
       sparkles: [],
       lastSafeX: 260,
@@ -360,7 +380,8 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
 
   // Countdown sequence: Ready! -> Set! -> Goooo!
   useEffect(() => {
-    if (phase !== 'countdown') return;
+    if (phase !== 'countdown' || isPaused) return;
+    setCountdownText('Ready!');
     const t1 = setTimeout(() => {
       setCountdownText('Set!');
       playSfx(38);
@@ -377,11 +398,12 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
       clearTimeout(t2);
       clearTimeout(t3);
     };
-  }, [phase, playSfx]);
+  }, [phase, isPaused, playSfx]);
 
   // Keyboard listeners
   useEffect(() => {
     const onKeyDown = (e) => {
+      if (pausedRef.current) return;
       if (phaseRef.current === 'intro1' || phaseRef.current === 'intro2') {
         if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') {
           e.preventDefault();
@@ -483,11 +505,13 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
       w.elapsed += dt;
       const keys = keysRef.current;
 
-      // Horizontal movement
+      // Horizontal movement & natural facing direction
       if (keys.right) {
         w.vx = Math.min(MAX_SPEED, w.vx + ACCEL * dt);
+        w.facing = 1;
       } else if (keys.left) {
         w.vx = Math.max(-MAX_SPEED * 0.55, w.vx - ACCEL * dt);
+        w.facing = -1;
       } else {
         if (w.vx > 0) w.vx = Math.max(0, w.vx - FRICTION * dt);
         else if (w.vx < 0) w.vx = Math.min(0, w.vx + FRICTION * dt);
@@ -531,8 +555,8 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
         }
       } else {
         w.onGround = false;
-        const airAngle = Math.max(-0.35, Math.min(0.32, w.vy * 0.0005));
-        w.angle += (airAngle - w.angle) * Math.min(1, dt * 6);
+        // Keep bike naturally level in mid-air (smooth return to 0, no weird nose-dive/flip)
+        w.angle += (0 - w.angle) * Math.min(1, dt * 8);
       }
 
       // Dust particles behind rear tire
@@ -576,6 +600,7 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
         if (dx * dx + dy * dy < 38 * 38) {
           c.collected = true;
           w.coinsCollected += 1;
+          addCoins(100);
           playSfx(35); // coins.m4a
           // Spawn radial yellow burst rays
           for (let k = 0; k < 10; k++) {
@@ -593,9 +618,25 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
         }
       }
 
-      // Instant cliff respawn (no lives lost, keeps coins, 1:1 with p3.mp4 & p4.mp4)
+      // Cliff fall: lose 1 heart; respawn at last safe checkpoint or trigger defeat at 0 hearts
       if (w.py > w.cameraY + CANVAS_H + 110) {
         playSfx(37); // wrong.m4a
+        w.lives = Math.max(0, (w.lives ?? 3) - 1);
+        setHudLives(w.lives);
+        if (w.lives <= 0) {
+          doneRef.current = true;
+          const trailCoins = w.coinsCollected * 100;
+          setFinishStats({
+            won: false,
+            elapsed: w.elapsed,
+            headline: 'Game Over!',
+            timeBonus: 0,
+            coinBonus: trailCoins,
+            totalWon: trailCoins
+          });
+          setPhase('finished');
+          return;
+        }
         w.px = w.lastSafeX;
         w.py = w.lastSafeY - 12;
         w.vx = 0;
@@ -891,18 +932,21 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
         ctx.stroke();
       }
 
-      // 4g. Player Cyclist (Original Mike/Lisa Bike Sprites + Slope Rotation)
+      // 4g. Player Cyclist (Frames 0-3 = smooth pedaling; 4-5 = wheelie/jump poses)
       const frames = spritesRef.current.bikeFrames;
-      const frameIdx =
-        Math.abs(w.vx) > 15
-          ? Math.floor(w.animTime * (6 + Math.abs(w.vx) * 0.03)) % Math.max(1, frames.length)
-          : 0;
+      const pedalCount = Math.min(4, frames.length);
+      let frameIdx = 0;
+      if (w.onGround && Math.abs(w.vx) > 15 && pedalCount > 0) {
+        frameIdx = Math.floor(w.animTime * (6 + Math.abs(w.vx) * 0.03)) % pedalCount;
+      } else if (!w.onGround) {
+        frameIdx = 0;
+      }
       const bikeImg = frames[frameIdx];
 
       ctx.save();
       ctx.translate(w.px, w.py - 28);
       ctx.rotate(w.angle);
-      if (w.vx < -10) ctx.scale(-1, 1);
+      if ((w.facing ?? 1) < 0) ctx.scale(-1, 1);
 
       if (bikeImg && bikeImg.complete && bikeImg.naturalWidth > 0) {
         ctx.imageSmoothingEnabled = false;
@@ -919,7 +963,9 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
     const loop = (now) => {
       const dt = Math.min(0.04, (now - lastTs) / 1000);
       lastTs = now;
-      update(dt);
+      if (!pausedRef.current) {
+        update(dt);
+      }
       draw();
       rafId = requestAnimationFrame(loop);
     };
@@ -930,16 +976,26 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
 
   return (
     <div className="relative w-full h-full flex flex-col bg-slate-900 overflow-hidden select-none">
-      {/* Compact Top Race Bar */}
+      {/* Compact Top Race Bar (Lives, Time, Coins & Progress) */}
       <div className="flex items-center justify-between px-4 py-1.5 bg-slate-950/85 border-b border-emerald-400/40 text-white z-10 text-xs">
         <div className="flex items-center gap-3">
+          <div className="flex items-center gap-1" aria-label={`Lives: ${hudLives} of 3`}>
+            {[0, 1, 2].map((idx) => (
+              <span
+                key={idx}
+                className={`text-sm transition-opacity ${idx < hudLives ? 'opacity-100' : 'opacity-25 grayscale'}`}
+              >
+                ❤️
+              </span>
+            ))}
+          </div>
           <span className="font-bold text-amber-300">⏱ {hudTime.toFixed(1)}s</span>
           <span className="px-2.5 py-0.5 rounded-lg bg-amber-500/20 border border-amber-400/60 text-amber-300 font-bold">
             🪙 +{hudCoins}
           </span>
         </div>
 
-        <div className="flex items-center gap-2 w-48 sm:w-64">
+        <div className="flex items-center gap-2 w-48 sm:w-72">
           <div className="flex-1 h-2.5 bg-slate-800 rounded-full overflow-hidden border border-white/20">
             <div
               className="h-full bg-gradient-to-r from-emerald-400 to-lime-300 transition-all duration-100"
@@ -948,10 +1004,6 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
           </div>
           <span className="font-bold text-emerald-300 w-9 text-right">{hudProgress}%</span>
         </div>
-
-        <span className="hidden sm:inline text-emerald-200 font-semibold">
-          ← / → Move • SPACE Jump
-        </span>
       </div>
 
       {/* Main 2D Canvas Viewport */}
@@ -1032,7 +1084,9 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
             <h2 className="font-hanken font-bold text-4xl sm:text-5xl drop-shadow-lg mb-3">
               {finishStats.headline}
             </h2>
-            <p className="font-hanken text-xl sm:text-2xl text-white/90">You Won:</p>
+            <p className="font-hanken text-xl sm:text-2xl text-white/90">
+              {finishStats.won === false ? 'You collected:' : 'You Won:'}
+            </p>
             <div className="flex items-center justify-center gap-2 mt-1 mb-6">
               <span className="font-hanken font-bold text-4xl sm:text-5xl">
                 {finishStats.totalWon}
@@ -1044,23 +1098,41 @@ export default function MountainBikeCanvas({ character, onComplete, playSfx }) {
               />
             </div>
 
-            <div className="flex flex-col gap-3 w-56">
+            <div className="flex flex-col gap-3 w-full" style={{ maxWidth: '260px' }}>
               <button
+                type="button"
                 onClick={resetGame}
-                className="w-full py-2.5 rounded-lg bg-[#5294c4] hover:bg-[#61a5d6] border-[3px] border-[#d96c2c] text-white font-hanken font-bold text-xl shadow-lg transition-transform active:scale-95"
+                style={{
+                  backgroundImage: `url("${assetUrl('sprites/boton_2.png')}")`,
+                  backgroundSize: '100% 100%',
+                  backgroundRepeat: 'no-repeat',
+                  height: '46px'
+                }}
+                className="w-full flex items-center justify-center text-white font-hanken font-bold text-xl transition-transform hover:scale-[1.02] active:scale-95"
               >
                 Retry
               </button>
               <button
+                type="button"
                 onClick={() =>
                   onComplete({
-                    won: true,
+                    won: finishStats.won !== false,
                     score: finishStats.totalWon,
-                    coinsEarned: finishStats.totalWon,
-                    summary: `${finishStats.headline} Finished Bosque de la Hoja in ${finishStats.elapsed.toFixed(1)}s (+${finishStats.timeBonus} time bonus & +${finishStats.coinBonus} trail coins).`
+                    coinsEarned: finishStats.won === false ? 0 : finishStats.timeBonus,
+                    returnToMapImmediately: true,
+                    summary:
+                      finishStats.won === false
+                        ? 'Ran out of hearts on the Bosque de la Hoja trail.'
+                        : `${finishStats.headline} Finished Bosque de la Hoja in ${finishStats.elapsed.toFixed(1)}s (+${finishStats.timeBonus} time bonus & +${finishStats.coinBonus} trail coins).`
                   })
                 }
-                className="w-full py-2.5 rounded-lg bg-[#5294c4] hover:bg-[#61a5d6] border-[3px] border-[#d96c2c] text-white font-hanken font-bold text-xl shadow-lg transition-transform active:scale-95"
+                style={{
+                  backgroundImage: `url("${assetUrl('sprites/boton_2.png')}")`,
+                  backgroundSize: '100% 100%',
+                  backgroundRepeat: 'no-repeat',
+                  height: '46px'
+                }}
+                className="w-full flex items-center justify-center text-white font-hanken font-bold text-xl transition-transform hover:scale-[1.02] active:scale-95"
               >
                 Return to map
               </button>

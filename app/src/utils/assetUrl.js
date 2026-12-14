@@ -1,6 +1,6 @@
 /**
  * Resolves any asset relative path from src/data/*.json
- * (e.g. "sprites/fondo.png", "audio/Tema del juego.m4a", "/assets/sprites/...")
+ * (e.g. "sprites/fondo.png", "audio/Tema_del_juego.m4a", "/assets/sprites/...")
  * into a properly URL-encoded path under "./assets/..."
  */
 export function assetUrl(rawPath) {

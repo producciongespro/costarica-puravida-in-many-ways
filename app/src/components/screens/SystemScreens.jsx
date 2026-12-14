@@ -38,7 +38,7 @@ export function GlossaryScreen() {
   const [activeTerm, setActiveTerm] = useState(() => allTerms[0] || null);
 
   useEffect(() => {
-    playMusic(0); // Tema del juego.m4a
+    playMusic(0); // Tema_del_juego.m4a
   }, [playMusic]);
 
   const categories = useMemo(() => {
@@ -433,7 +433,7 @@ export function CreditsScreen() {
   const meta = gameConfig.meta;
 
   useEffect(() => {
-    playMusic(23); // audio/Credits Costa Rica Pura Vida.m4a
+    playMusic(23); // audio/Credits_Costa_Rica_Pura_Vida.m4a
   }, [playMusic]);
 
   const handleBack = () => {
@@ -454,7 +454,7 @@ export function CreditsScreen() {
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-sky-300/30 pb-4 mb-4">
           <div className="flex items-center gap-3">
             <img
-              src={assetUrl('sprites/Logo Costa Rica Final copy.png')}
+              src={assetUrl('sprites/Logo_Costa_Rica_Final_copy.png')}
               alt="Logo"
               className="h-14 object-contain"
             />

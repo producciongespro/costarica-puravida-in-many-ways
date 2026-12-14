@@ -15,7 +15,7 @@
       "provinceId": 0,
       "provinceCode": "SJ",
       "provinceName": "San José",
-      "coatOfArmsSprite": "sprites/EscudoSanJosé.png",
+      "coatOfArmsSprite": "sprites/EscudoSanJose.png",
       "questionCount": 10,
       "questions": [
         {
@@ -34,7 +34,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "001 Has San Jose always been our capital city",
-            "file": "audio/001 Has San Jose always been our capital city.m4a",
+            "file": "audio/001_Has_San_Jose_always_been_our_capital_city.m4a",
             "durationSeconds": 2.9363
           },
           "options": [
@@ -68,7 +68,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "002 Is there a Pre-Columbian Gold Museum",
-            "file": "audio/002 Is there a Pre-Columbian Gold Museum.m4a",
+            "file": "audio/002_Is_there_a_Pre-Columbian_Gold_Museum.m4a",
             "durationSeconds": 2.369
           },
           "options": [
@@ -102,7 +102,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "003 3. The National Theater is located near “Plaza de la Cultura”",
-            "file": "audio/003 3. The National Theater is located near “Plaza de la Cultura”.m4a",
+            "file": "audio/003_3._The_National_Theater_is_located_near_Plaza_de_la_Cultura.m4a",
             "durationSeconds": 3.7705
           },
           "options": [
@@ -136,7 +136,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "004 The National Stadium is located in “Morazán” Park",
-            "file": "audio/004 The National Stadium is located in “Morazán” Park.m4a",
+            "file": "audio/004_The_National_Stadium_is_located_in_Morazan_Park.m4a",
             "durationSeconds": 3.1698
           },
           "options": [
@@ -170,7 +170,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "005 At the National Theater you can…",
-            "file": "audio/005 At the National Theater you can….m4a",
+            "file": "audio/005_At_the_National_Theater_you_can.m4a",
             "durationSeconds": 2.2689
           },
           "options": [
@@ -210,7 +210,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "006 Mark activities you can do at “ The Sabana “ in San Jose",
-            "file": "audio/006 Mark activities you can do at “ The Sabana “ in San Jose.m4a",
+            "file": "audio/006_Mark_activities_you_can_do_at_The_Sabana_in_San_Jose.m4a",
             "durationSeconds": 4.2042
           },
           "options": [
@@ -280,7 +280,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "007 What would you recommend tourists to buy at the Central Market",
-            "file": "audio/007 What would you recommend tourists to buy at the Central Market.m4a",
+            "file": "audio/007_What_would_you_recommend_tourists_to_buy_at_the_Central_Market.m4a",
             "durationSeconds": 5.5722
           },
           "options": [
@@ -338,7 +338,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "008. What can you see at the Costa Rican National Museum",
-            "file": "audio/008. What can you see at the Costa Rican National Museum.m4a",
+            "file": "audio/008._What_can_you_see_at_the_Costa_Rican_National_Museum.m4a",
             "durationSeconds": 5.7724
           },
           "options": [
@@ -396,7 +396,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "009 Which one of these is your favorite exhibition at the “Museo de los Niños”",
-            "file": "audio/009 Which one of these is your favorite exhibition at the “Museo de los Niños”.m4a",
+            "file": "audio/009_Which_one_of_these_is_your_favorite_exhibition_at_the_Museo_de_los_Ninos.m4a",
             "durationSeconds": 9.1425
           },
           "options": [
@@ -454,7 +454,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "010 What activities can people do in San Jose",
-            "file": "audio/010 What activities can people do in San Jose.m4a",
+            "file": "audio/010_What_activities_can_people_do_in_San_Jose.m4a",
             "durationSeconds": 5.639
           },
           "options": [
@@ -527,7 +527,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "001 Is “Bosque de la Hoja” a place where you can enjoy nature",
-            "file": "audio/001 Is “Bosque de la Hoja” a place where you can enjoy nature.m4a",
+            "file": "audio/001_Is_Bosque_de_la_Hoja_a_place_where_you_can_enjoy_nature.m4a",
             "durationSeconds": 3.4844
           },
           "options": [
@@ -561,7 +561,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "002 Can you go surfing in Heredia",
-            "file": "audio/002 Can you go surfing in Heredia.m4a",
+            "file": "audio/002_Can_you_go_surfing_in_Heredia.m4a",
             "durationSeconds": 1.8574
           },
           "options": [
@@ -595,7 +595,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "003 Is Heredia called the city of flowers",
-            "file": "audio/003 Is Heredia called the city of flowers.m4a",
+            "file": "audio/003_Is_Heredia_called_the_city_of_flowers.m4a",
             "durationSeconds": 2.4691
           },
           "options": [
@@ -629,7 +629,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "004 Heredia is divided into six cantons",
-            "file": "audio/004 Heredia is divided into six cantons.m4a",
+            "file": "audio/004_Heredia_is_divided_into_six_cantons.m4a",
             "durationSeconds": 3.0363
           },
           "options": [
@@ -663,7 +663,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "005 Braulio Carrillo National Park is located in Heredia",
-            "file": "audio/005 Braulio Carrillo National Park is located in Heredia.m4a",
+            "file": "audio/005_Braulio_Carrillo_National_Park_is_located_in_Heredia.m4a",
             "durationSeconds": 3.8372
           },
           "options": [
@@ -697,7 +697,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "006 What can you buy at the “Mercado Central de Heredia”",
-            "file": "audio/006 What can you buy at the “Mercado Central de Heredia”.m4a",
+            "file": "audio/006_What_can_you_buy_at_the_Mercado_Central_de_Heredia.m4a",
             "durationSeconds": 2.9363
           },
           "options": [
@@ -755,7 +755,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "008 Which of the following is a typical dish from Heredia",
-            "file": "audio/008 Which of the following is a typical dish from Heredia.m4a",
+            "file": "audio/008_Which_of_the_following_is_a_typical_dish_from_Heredia.m4a",
             "durationSeconds": 2.9696
           },
           "options": [
@@ -801,7 +801,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "009 If you went to Barva Volcano, what would you take",
-            "file": "audio/009 If you went to Barva Volcano, what would you take.m4a",
+            "file": "audio/009_If_you_went_to_Barva_Volcano_what_would_you_take.m4a",
             "durationSeconds": 3.1698
           },
           "options": [
@@ -859,7 +859,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "010 What sports can you practice in Heredia",
-            "file": "audio/010 What sports can you practice in Heredia.m4a",
+            "file": "audio/010_What_sports_can_you_practice_in_Heredia.m4a",
             "durationSeconds": 2.2689
           },
           "options": [
@@ -926,7 +926,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "001 The virgin of Los Angeles is located in the original cathedral of Cartago",
-            "file": "audio/001 The virgin of Los Angeles is located in the original cathedral of Cartago.m4a",
+            "file": "audio/001_The_virgin_of_Los_Angeles_is_located_in_the_original_cathedral_of_Cartago.m4a",
             "durationSeconds": 5.005
           },
           "options": [
@@ -960,7 +960,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "002 Every year, hundreds of Costa Rican travel to Cartago for religious reasons",
-            "file": "audio/002 Every year, hundreds of Costa Rican travel to Cartago for religious reasons.m4a",
+            "file": "audio/002_Every_year_hundreds_of_Costa_Rican_travel_to_Cartago_for_religious_reasons.m4a",
             "durationSeconds": 5.1718
           },
           "options": [
@@ -994,7 +994,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "003 What can you see at the Lankester Botanical Gardens",
-            "file": "audio/003 What can you see at the Lankester Botanical Gardens.m4a",
+            "file": "audio/003_What_can_you_see_at_the_Lankester_Botanical_Gardens.m4a",
             "durationSeconds": 3.5702
           },
           "options": [
@@ -1040,7 +1040,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "004 Cartago was Costa Rica’s first capital",
-            "file": "audio/004 Cartago was Costa Rica’s first capital.m4a",
+            "file": "audio/004_Cartago_was_Costa_Ricas_first_capital.m4a",
             "durationSeconds": 2.8695
           },
           "options": [
@@ -1074,7 +1074,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "005 Turrialba is famous for producing high quality coffee",
-            "file": "audio/005 Turrialba is famous for producing high quality coffee.m4a",
+            "file": "audio/005_Turrialba_is_famous_for_producing_high_quality_coffee.m4a",
             "durationSeconds": 3.4034
           },
           "options": [
@@ -1108,7 +1108,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "006 What should you take with you on the Pacuare River for safety",
-            "file": "audio/006 What should you take with you on the Pacuare River for safety.m4a",
+            "file": "audio/006_What_should_you_take_with_you_on_the_Pacuare_River_for_safety.m4a",
             "durationSeconds": 3.6703
           },
           "options": [
@@ -1154,7 +1154,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "007 What caused the destruction of the Santiago Apostle Church",
-            "file": "audio/007 What caused the destruction of the Santiago Apostle Church.m4a",
+            "file": "audio/007_What_caused_the_destruction_of_the_Santiago_Apostle_Church.m4a",
             "durationSeconds": 4.371
           },
           "options": [
@@ -1200,7 +1200,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "008 In what direction is Cartago principally located from San Jose",
-            "file": "audio/008 In what direction is Cartago principally located from San Jose.m4a",
+            "file": "audio/008_In_what_direction_is_Cartago_principally_located_from_San_Jose.m4a",
             "durationSeconds": 4.2376
           },
           "options": [
@@ -1246,7 +1246,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "009 Cartago is Costa Rica’s smallest province",
-            "file": "audio/009 Cartago is Costa Rica’s smallest province.m4a",
+            "file": "audio/009_Cartago_is_Costa_Ricas_smallest_province.m4a",
             "durationSeconds": 2.7027
           },
           "options": [
@@ -1280,7 +1280,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "010 Cartago has a coastline",
-            "file": "audio/010 Cartago has a coastline.m4a",
+            "file": "audio/010_Cartago_has_a_coastline.m4a",
             "durationSeconds": 1.5349
           },
           "options": [
@@ -1323,7 +1323,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "001. Is there an international airport in Alajuela",
-            "file": "audio/001. Is there an international airport in Alajuela.m4a",
+            "file": "audio/001._Is_there_an_international_airport_in_Alajuela.m4a",
             "durationSeconds": 2.9363
           },
           "options": [
@@ -1357,7 +1357,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "002. Was Costa Rica’s national hero born in Alajuela",
-            "file": "audio/002. Was Costa Rica’s national hero born in Alajuela.m4a",
+            "file": "audio/002._Was_Costa_Ricas_national_hero_born_in_Alajuela.m4a",
             "durationSeconds": 3.37
           },
           "options": [
@@ -1391,7 +1391,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "003. What is Alajuela also called",
-            "file": "audio/003. What is Alajuela also called.m4a",
+            "file": "audio/003._What_is_Alajuela_also_called.m4a",
             "durationSeconds": 1.9686
           },
           "options": [
@@ -1437,7 +1437,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "004 What tourist attractions can you find in La Fortuna de San Carlos",
-            "file": "audio/004 What tourist attractions can you find in La Fortuna de San Carlos.m4a",
+            "file": "audio/004_What_tourist_attractions_can_you_find_in_La_Fortuna_de_San_Carlos.m4a",
             "durationSeconds": 4.1375
           },
           "options": [
@@ -1495,7 +1495,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "005 What would you take on a trip to Rio Celeste",
-            "file": "audio/005 What would you take on a trip to Rio Celeste.m4a",
+            "file": "audio/005_What_would_you_take_on_a_trip_to_Rio_Celeste.m4a",
             "durationSeconds": 2.4358
           },
           "options": [
@@ -1541,7 +1541,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "006 What forms of transportation can you take to get to Nicaragua from Alajuela",
-            "file": "audio/006 What forms of transportation can you take to get to Nicaragua from Alajuela.m4a",
+            "file": "audio/006_What_forms_of_transportation_can_you_take_to_get_to_Nicaragua_from_Alajuela.m4a",
             "durationSeconds": 5.1718
           },
           "options": [
@@ -1587,7 +1587,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "007 What volcanoes are located in Alajuela",
-            "file": "audio/007 What volcanoes are located in Alajuela.m4a",
+            "file": "audio/007_What_volcanoes_are_located_in_Alajuela.m4a",
             "durationSeconds": 2.8028
           },
           "options": [
@@ -1639,7 +1639,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "008 What volcanoes are located in Alajuela",
-            "file": "audio/008 What volcanoes are located in Alajuela.m4a",
+            "file": "audio/008_What_volcanoes_are_located_in_Alajuela.m4a",
             "durationSeconds": 3.2699
           },
           "options": [
@@ -1685,7 +1685,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "010 What is the most famous town in Alajuela for its cheese",
-            "file": "audio/010 What is the most famous town in Alajuela for its cheese.m4a",
+            "file": "audio/010_What_is_the_most_famous_town_in_Alajuela_for_its_cheese.m4a",
             "durationSeconds": 3.3367
           },
           "options": [
@@ -1740,7 +1740,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "001 The following animal(s) can be found in Corcovado National Park",
-            "file": "audio/001 The following animal(s) can be found in Corcovado National Park.m4a",
+            "file": "audio/001_The_following_animals_can_be_found_in_Corcovado_National_Park.m4a",
             "durationSeconds": 4.4711
           },
           "options": [
@@ -1786,7 +1786,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "002 Which of the following is the largest city in the province of Puntarenas",
-            "file": "audio/002 Which of the following is the largest city in the province of Puntarenas.m4a",
+            "file": "audio/002_Which_of_the_following_is_the_largest_city_in_the_province_of_Puntarenas.m4a",
             "durationSeconds": 3.8705
           },
           "options": [
@@ -1832,7 +1832,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "003 San Vito was founded by French Immigrants",
-            "file": "audio/003 San Vito was founded by French Immigrants.m4a",
+            "file": "audio/003_San_Vito_was_founded_by_French_Immigrants.m4a",
             "durationSeconds": 3.2032
           },
           "options": [
@@ -1866,7 +1866,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "004 The province of Puntarenas is divided into 20 cantons",
-            "file": "audio/004 The province of Puntarenas is divided into 20 cantons.m4a",
+            "file": "audio/004_The_province_of_Puntarenas_is_divided_into_20_cantons.m4a",
             "durationSeconds": 4.004
           },
           "options": [
@@ -1900,7 +1900,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "005 Which of the following National Parks are not located in the province of Puntarenas",
-            "file": "audio/005 Which of the following National Parks are not located in the province of Puntarenas.m4a",
+            "file": "audio/005_Which_of_the_following_National_Parks_are_not_located_in_the_province_of_Puntarenas.m4a",
             "durationSeconds": 5.639
           },
           "options": [
@@ -1946,7 +1946,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "006 Isla de Coco is part of the province of Puntarenas",
-            "file": "audio/006 Isla de Coco is part of the province of Puntarenas.m4a",
+            "file": "audio/006_Isla_de_Coco_is_part_of_the_province_of_Puntarenas.m4a",
             "durationSeconds": 3.7037
           },
           "options": [
@@ -1980,7 +1980,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "007 The Province of Puntarenas is home to which of the following Indigenous Groups",
-            "file": "audio/007 The Province of Puntarenas is home to which of the following Indigenous Groups.m4a",
+            "file": "audio/007_The_Province_of_Puntarenas_is_home_to_which_of_the_following_Indigenous_Groups.m4a",
             "durationSeconds": 4.4044
           },
           "options": [
@@ -2026,7 +2026,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "008 Which of the following provinces does Puntarenas NOT border",
-            "file": "audio/008 Which of the following provinces does Puntarenas NOT border.m4a",
+            "file": "audio/008_Which_of_the_following_provinces_does_Puntarenas_NOT_border.m4a",
             "durationSeconds": 4.1375
           },
           "options": [
@@ -2072,7 +2072,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "009 The famous “Whale’s Tail” is located in Jaco Beach",
-            "file": "audio/009 The famous “Whale’s Tail” is located in Jaco Beach.m4a",
+            "file": "audio/009_The_famous_Whales_Tail_is_located_in_Jaco_Beach.m4a",
             "durationSeconds": 3.7371
           },
           "options": [
@@ -2106,7 +2106,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "010 Puntarenas has the smallest population of any province in Costa Rica",
-            "file": "audio/010 Puntarenas has the smallest population of any province in Costa Rica.m4a",
+            "file": "audio/010_Puntarenas_has_the_smallest_population_of_any_province_in_Costa_Rica.m4a",
             "durationSeconds": 4.6046
           },
           "options": [
@@ -2149,7 +2149,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "001 What is the capital of Guanacaste",
-            "file": "audio/001 What is the capital of Guanacaste.m4a",
+            "file": "audio/001_What_is_the_capital_of_Guanacaste.m4a",
             "durationSeconds": 2.3023
           },
           "options": [
@@ -2195,7 +2195,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "002 What is the base of the majority of the foods in Guanacaste",
-            "file": "audio/002 What is the base of the majority of the foods in Guanacaste.m4a",
+            "file": "audio/002_What_is_the_base_of_the_majority_of_the_foods_in_Guanacaste.m4a",
             "durationSeconds": 3.8705
           },
           "options": [
@@ -2241,7 +2241,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "003 What is the base of the majority of the foods in Guanacaste",
-            "file": "audio/003 What is the base of the majority of the foods in Guanacaste.m4a",
+            "file": "audio/003_What_is_the_base_of_the_majority_of_the_foods_in_Guanacaste.m4a",
             "durationSeconds": 5.6723
           },
           "options": [
@@ -2287,7 +2287,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "004 Which of the following cities is best known for its “Fiestas Tipicas",
-            "file": "audio/004 Which of the following cities is best known for its “Fiestas Tipicas.m4a",
+            "file": "audio/004_Which_of_the_following_cities_is_best_known_for_its_Fiestas_Tipicas.m4a",
             "durationSeconds": 4.1041
           },
           "options": [
@@ -2333,7 +2333,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "What is Monte Verde´s most famous attraction",
-            "file": "audio/What is Monte Verde´s most famous attraction.m4a",
+            "file": "audio/What_is_Monte_Verdes_most_famous_attraction.m4a",
             "durationSeconds": 3.2032
           },
           "options": [
@@ -2379,7 +2379,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "006 All of the following are beaches in Guanacaste except",
-            "file": "audio/006 All of the following are beaches in Guanacaste except.m4a",
+            "file": "audio/006_All_of_the_following_are_beaches_in_Guanacaste_except.m4a",
             "durationSeconds": 3.6703
           },
           "options": [
@@ -2425,7 +2425,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "007 Which of the following is considered the cultural center of Guanacaste",
-            "file": "audio/007 Which of the following is considered the cultural center of Guanacaste.m4a",
+            "file": "audio/007_Which_of_the_following_is_considered_the_cultural_center_of_Guanacaste.m4a",
             "durationSeconds": 4.4711
           },
           "options": [
@@ -2471,7 +2471,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "008 In what area of Guanacaste is the “Blue Zone” located",
-            "file": "audio/008 In what area of Guanacaste is the “Blue Zone” located.m4a",
+            "file": "audio/008_In_what_area_of_Guanacaste_is_the_Blue_Zone_located.m4a",
             "durationSeconds": 3.7371
           },
           "options": [
@@ -2517,7 +2517,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "009 When did Guanacaste officially become part of Costa Rica",
-            "file": "audio/009 When did Guanacaste officially become part of Costa Rica.m4a",
+            "file": "audio/009_When_did_Guanacaste_officially_become_part_of_Costa_Rica.m4a",
             "durationSeconds": 3.8038
           },
           "options": [
@@ -2563,7 +2563,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "010 What is the name of the indigenous tribe that once populated the majority of Guanacaste",
-            "file": "audio/010 What is the name of the indigenous tribe that once populated the majority of Guanacaste.m4a",
+            "file": "audio/010_What_is_the_name_of_the_indigenous_tribe_that_once_populated_the_majority_of_Guanacaste.m4a",
             "durationSeconds": 5.5389
           },
           "options": [
@@ -2618,7 +2618,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "001Is Limón located on the Pacific Coast",
-            "file": "audio/001Is Limón located on the Pacific Coast.m4a",
+            "file": "audio/001Is_Limon_located_on_the_Pacific_Coast.m4a",
             "durationSeconds": 2.6026
           },
           "options": [
@@ -2652,7 +2652,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "002. Are the stunning Talamanca Mountains Located at the southern end of Limon",
-            "file": "audio/002. Are the stunning Talamanca Mountains Located at the southern end of Limon.m4a",
+            "file": "audio/002._Are_the_stunning_Talamanca_Mountains_Located_at_the_southern_end_of_Limon.m4a",
             "durationSeconds": 4.5379
           },
           "options": [
@@ -2686,7 +2686,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "003. Limón has its own airport",
-            "file": "audio/003. Limón has its own airport.m4a",
+            "file": "audio/003._Limon_has_its_own_airport.m4a",
             "durationSeconds": 2.2022
           },
           "options": [
@@ -2720,7 +2720,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "004. Tortuguero National Park is located in Limón",
-            "file": "audio/004. Tortuguero National Park is located in Limón.m4a",
+            "file": "audio/004._Tortuguero_National_Park_is_located_in_Limon.m4a",
             "durationSeconds": 3.3367
           },
           "options": [
@@ -2754,7 +2754,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "005 Limon is consider",
-            "file": "audio/005 Limon is consider.m4a",
+            "file": "audio/005_Limon_is_consider.m4a",
             "durationSeconds": 11.8118
           },
           "options": [
@@ -2788,7 +2788,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "006 fauna cahuita",
-            "file": "audio/006 fauna cahuita.m4a",
+            "file": "audio/006_fauna_cahuita.m4a",
             "durationSeconds": 4.0707
           },
           "options": [
@@ -2870,7 +2870,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "007 What sports can you practice in Limón",
-            "file": "audio/007 What sports can you practice in Limón.m4a",
+            "file": "audio/007_What_sports_can_you_practice_in_Limon.m4a",
             "durationSeconds": 2.2689
           },
           "options": [
@@ -2916,7 +2916,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "008. Identify which one of the following is an important event in Limón",
-            "file": "audio/008. Identify which one of the following is an important event in Limón.m4a",
+            "file": "audio/008._Identify_which_one_of_the_following_is_an_important_event_in_Limon.m4a",
             "durationSeconds": 4.1041
           },
           "options": [
@@ -2956,7 +2956,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "009. Which of the following are famous beaches in Limón",
-            "file": "audio/009. Which of the following are famous beaches in Limón.m4a",
+            "file": "audio/009._Which_of_the_following_are_famous_beaches_in_Limon.m4a",
             "durationSeconds": 3.0698
           },
           "options": [
@@ -3002,7 +3002,7 @@
           "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
           "questionAudio": {
             "clipName": "Mark the typical dishes form Limón that you have tasted",
-            "file": "audio/Mark the typical dishes form Limón that you have tasted.m4a",
+            "file": "audio/Mark_the_typical_dishes_form_Limon_that_you_have_tasted.m4a",
             "durationSeconds": 5.4054
           },
           "options": [
@@ -3064,7 +3064,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "001 Has San Jose always been our capital city",
-        "file": "audio/001 Has San Jose always been our capital city.m4a",
+        "file": "audio/001_Has_San_Jose_always_been_our_capital_city.m4a",
         "durationSeconds": 2.9363
       },
       "options": [
@@ -3098,7 +3098,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "002 Is there a Pre-Columbian Gold Museum",
-        "file": "audio/002 Is there a Pre-Columbian Gold Museum.m4a",
+        "file": "audio/002_Is_there_a_Pre-Columbian_Gold_Museum.m4a",
         "durationSeconds": 2.369
       },
       "options": [
@@ -3132,7 +3132,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "003 3. The National Theater is located near “Plaza de la Cultura”",
-        "file": "audio/003 3. The National Theater is located near “Plaza de la Cultura”.m4a",
+        "file": "audio/003_3._The_National_Theater_is_located_near_Plaza_de_la_Cultura.m4a",
         "durationSeconds": 3.7705
       },
       "options": [
@@ -3166,7 +3166,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "004 The National Stadium is located in “Morazán” Park",
-        "file": "audio/004 The National Stadium is located in “Morazán” Park.m4a",
+        "file": "audio/004_The_National_Stadium_is_located_in_Morazan_Park.m4a",
         "durationSeconds": 3.1698
       },
       "options": [
@@ -3200,7 +3200,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "005 At the National Theater you can…",
-        "file": "audio/005 At the National Theater you can….m4a",
+        "file": "audio/005_At_the_National_Theater_you_can.m4a",
         "durationSeconds": 2.2689
       },
       "options": [
@@ -3240,7 +3240,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "006 Mark activities you can do at “ The Sabana “ in San Jose",
-        "file": "audio/006 Mark activities you can do at “ The Sabana “ in San Jose.m4a",
+        "file": "audio/006_Mark_activities_you_can_do_at_The_Sabana_in_San_Jose.m4a",
         "durationSeconds": 4.2042
       },
       "options": [
@@ -3310,7 +3310,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "007 What would you recommend tourists to buy at the Central Market",
-        "file": "audio/007 What would you recommend tourists to buy at the Central Market.m4a",
+        "file": "audio/007_What_would_you_recommend_tourists_to_buy_at_the_Central_Market.m4a",
         "durationSeconds": 5.5722
       },
       "options": [
@@ -3368,7 +3368,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "008. What can you see at the Costa Rican National Museum",
-        "file": "audio/008. What can you see at the Costa Rican National Museum.m4a",
+        "file": "audio/008._What_can_you_see_at_the_Costa_Rican_National_Museum.m4a",
         "durationSeconds": 5.7724
       },
       "options": [
@@ -3426,7 +3426,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "009 Which one of these is your favorite exhibition at the “Museo de los Niños”",
-        "file": "audio/009 Which one of these is your favorite exhibition at the “Museo de los Niños”.m4a",
+        "file": "audio/009_Which_one_of_these_is_your_favorite_exhibition_at_the_Museo_de_los_Ninos.m4a",
         "durationSeconds": 9.1425
       },
       "options": [
@@ -3484,7 +3484,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "010 What activities can people do in San Jose",
-        "file": "audio/010 What activities can people do in San Jose.m4a",
+        "file": "audio/010_What_activities_can_people_do_in_San_Jose.m4a",
         "durationSeconds": 5.639
       },
       "options": [
@@ -3548,7 +3548,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "001 Is “Bosque de la Hoja” a place where you can enjoy nature",
-        "file": "audio/001 Is “Bosque de la Hoja” a place where you can enjoy nature.m4a",
+        "file": "audio/001_Is_Bosque_de_la_Hoja_a_place_where_you_can_enjoy_nature.m4a",
         "durationSeconds": 3.4844
       },
       "options": [
@@ -3582,7 +3582,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "002 Can you go surfing in Heredia",
-        "file": "audio/002 Can you go surfing in Heredia.m4a",
+        "file": "audio/002_Can_you_go_surfing_in_Heredia.m4a",
         "durationSeconds": 1.8574
       },
       "options": [
@@ -3616,7 +3616,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "003 Is Heredia called the city of flowers",
-        "file": "audio/003 Is Heredia called the city of flowers.m4a",
+        "file": "audio/003_Is_Heredia_called_the_city_of_flowers.m4a",
         "durationSeconds": 2.4691
       },
       "options": [
@@ -3650,7 +3650,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "004 Heredia is divided into six cantons",
-        "file": "audio/004 Heredia is divided into six cantons.m4a",
+        "file": "audio/004_Heredia_is_divided_into_six_cantons.m4a",
         "durationSeconds": 3.0363
       },
       "options": [
@@ -3684,7 +3684,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "005 Braulio Carrillo National Park is located in Heredia",
-        "file": "audio/005 Braulio Carrillo National Park is located in Heredia.m4a",
+        "file": "audio/005_Braulio_Carrillo_National_Park_is_located_in_Heredia.m4a",
         "durationSeconds": 3.8372
       },
       "options": [
@@ -3718,7 +3718,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "006 What can you buy at the “Mercado Central de Heredia”",
-        "file": "audio/006 What can you buy at the “Mercado Central de Heredia”.m4a",
+        "file": "audio/006_What_can_you_buy_at_the_Mercado_Central_de_Heredia.m4a",
         "durationSeconds": 2.9363
       },
       "options": [
@@ -3776,7 +3776,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "008 Which of the following is a typical dish from Heredia",
-        "file": "audio/008 Which of the following is a typical dish from Heredia.m4a",
+        "file": "audio/008_Which_of_the_following_is_a_typical_dish_from_Heredia.m4a",
         "durationSeconds": 2.9696
       },
       "options": [
@@ -3822,7 +3822,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "009 If you went to Barva Volcano, what would you take",
-        "file": "audio/009 If you went to Barva Volcano, what would you take.m4a",
+        "file": "audio/009_If_you_went_to_Barva_Volcano_what_would_you_take.m4a",
         "durationSeconds": 3.1698
       },
       "options": [
@@ -3880,7 +3880,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "010 What sports can you practice in Heredia",
-        "file": "audio/010 What sports can you practice in Heredia.m4a",
+        "file": "audio/010_What_sports_can_you_practice_in_Heredia.m4a",
         "durationSeconds": 2.2689
       },
       "options": [
@@ -3938,7 +3938,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "001 The virgin of Los Angeles is located in the original cathedral of Cartago",
-        "file": "audio/001 The virgin of Los Angeles is located in the original cathedral of Cartago.m4a",
+        "file": "audio/001_The_virgin_of_Los_Angeles_is_located_in_the_original_cathedral_of_Cartago.m4a",
         "durationSeconds": 5.005
       },
       "options": [
@@ -3972,7 +3972,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "002 Every year, hundreds of Costa Rican travel to Cartago for religious reasons",
-        "file": "audio/002 Every year, hundreds of Costa Rican travel to Cartago for religious reasons.m4a",
+        "file": "audio/002_Every_year_hundreds_of_Costa_Rican_travel_to_Cartago_for_religious_reasons.m4a",
         "durationSeconds": 5.1718
       },
       "options": [
@@ -4006,7 +4006,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "003 What can you see at the Lankester Botanical Gardens",
-        "file": "audio/003 What can you see at the Lankester Botanical Gardens.m4a",
+        "file": "audio/003_What_can_you_see_at_the_Lankester_Botanical_Gardens.m4a",
         "durationSeconds": 3.5702
       },
       "options": [
@@ -4052,7 +4052,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "004 Cartago was Costa Rica’s first capital",
-        "file": "audio/004 Cartago was Costa Rica’s first capital.m4a",
+        "file": "audio/004_Cartago_was_Costa_Ricas_first_capital.m4a",
         "durationSeconds": 2.8695
       },
       "options": [
@@ -4086,7 +4086,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "005 Turrialba is famous for producing high quality coffee",
-        "file": "audio/005 Turrialba is famous for producing high quality coffee.m4a",
+        "file": "audio/005_Turrialba_is_famous_for_producing_high_quality_coffee.m4a",
         "durationSeconds": 3.4034
       },
       "options": [
@@ -4120,7 +4120,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "006 What should you take with you on the Pacuare River for safety",
-        "file": "audio/006 What should you take with you on the Pacuare River for safety.m4a",
+        "file": "audio/006_What_should_you_take_with_you_on_the_Pacuare_River_for_safety.m4a",
         "durationSeconds": 3.6703
       },
       "options": [
@@ -4166,7 +4166,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "007 What caused the destruction of the Santiago Apostle Church",
-        "file": "audio/007 What caused the destruction of the Santiago Apostle Church.m4a",
+        "file": "audio/007_What_caused_the_destruction_of_the_Santiago_Apostle_Church.m4a",
         "durationSeconds": 4.371
       },
       "options": [
@@ -4212,7 +4212,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "008 In what direction is Cartago principally located from San Jose",
-        "file": "audio/008 In what direction is Cartago principally located from San Jose.m4a",
+        "file": "audio/008_In_what_direction_is_Cartago_principally_located_from_San_Jose.m4a",
         "durationSeconds": 4.2376
       },
       "options": [
@@ -4258,7 +4258,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "009 Cartago is Costa Rica’s smallest province",
-        "file": "audio/009 Cartago is Costa Rica’s smallest province.m4a",
+        "file": "audio/009_Cartago_is_Costa_Ricas_smallest_province.m4a",
         "durationSeconds": 2.7027
       },
       "options": [
@@ -4292,7 +4292,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "010 Cartago has a coastline",
-        "file": "audio/010 Cartago has a coastline.m4a",
+        "file": "audio/010_Cartago_has_a_coastline.m4a",
         "durationSeconds": 1.5349
       },
       "options": [
@@ -4326,7 +4326,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "001. Is there an international airport in Alajuela",
-        "file": "audio/001. Is there an international airport in Alajuela.m4a",
+        "file": "audio/001._Is_there_an_international_airport_in_Alajuela.m4a",
         "durationSeconds": 2.9363
       },
       "options": [
@@ -4360,7 +4360,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "002. Was Costa Rica’s national hero born in Alajuela",
-        "file": "audio/002. Was Costa Rica’s national hero born in Alajuela.m4a",
+        "file": "audio/002._Was_Costa_Ricas_national_hero_born_in_Alajuela.m4a",
         "durationSeconds": 3.37
       },
       "options": [
@@ -4394,7 +4394,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "003. What is Alajuela also called",
-        "file": "audio/003. What is Alajuela also called.m4a",
+        "file": "audio/003._What_is_Alajuela_also_called.m4a",
         "durationSeconds": 1.9686
       },
       "options": [
@@ -4440,7 +4440,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "004 What tourist attractions can you find in La Fortuna de San Carlos",
-        "file": "audio/004 What tourist attractions can you find in La Fortuna de San Carlos.m4a",
+        "file": "audio/004_What_tourist_attractions_can_you_find_in_La_Fortuna_de_San_Carlos.m4a",
         "durationSeconds": 4.1375
       },
       "options": [
@@ -4498,7 +4498,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "005 What would you take on a trip to Rio Celeste",
-        "file": "audio/005 What would you take on a trip to Rio Celeste.m4a",
+        "file": "audio/005_What_would_you_take_on_a_trip_to_Rio_Celeste.m4a",
         "durationSeconds": 2.4358
       },
       "options": [
@@ -4544,7 +4544,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "006 What forms of transportation can you take to get to Nicaragua from Alajuela",
-        "file": "audio/006 What forms of transportation can you take to get to Nicaragua from Alajuela.m4a",
+        "file": "audio/006_What_forms_of_transportation_can_you_take_to_get_to_Nicaragua_from_Alajuela.m4a",
         "durationSeconds": 5.1718
       },
       "options": [
@@ -4590,7 +4590,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "007 What volcanoes are located in Alajuela",
-        "file": "audio/007 What volcanoes are located in Alajuela.m4a",
+        "file": "audio/007_What_volcanoes_are_located_in_Alajuela.m4a",
         "durationSeconds": 2.8028
       },
       "options": [
@@ -4642,7 +4642,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "008 What volcanoes are located in Alajuela",
-        "file": "audio/008 What volcanoes are located in Alajuela.m4a",
+        "file": "audio/008_What_volcanoes_are_located_in_Alajuela.m4a",
         "durationSeconds": 3.2699
       },
       "options": [
@@ -4688,7 +4688,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "010 What is the most famous town in Alajuela for its cheese",
-        "file": "audio/010 What is the most famous town in Alajuela for its cheese.m4a",
+        "file": "audio/010_What_is_the_most_famous_town_in_Alajuela_for_its_cheese.m4a",
         "durationSeconds": 3.3367
       },
       "options": [
@@ -4734,7 +4734,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "001 The following animal(s) can be found in Corcovado National Park",
-        "file": "audio/001 The following animal(s) can be found in Corcovado National Park.m4a",
+        "file": "audio/001_The_following_animals_can_be_found_in_Corcovado_National_Park.m4a",
         "durationSeconds": 4.4711
       },
       "options": [
@@ -4780,7 +4780,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "002 Which of the following is the largest city in the province of Puntarenas",
-        "file": "audio/002 Which of the following is the largest city in the province of Puntarenas.m4a",
+        "file": "audio/002_Which_of_the_following_is_the_largest_city_in_the_province_of_Puntarenas.m4a",
         "durationSeconds": 3.8705
       },
       "options": [
@@ -4826,7 +4826,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "003 San Vito was founded by French Immigrants",
-        "file": "audio/003 San Vito was founded by French Immigrants.m4a",
+        "file": "audio/003_San_Vito_was_founded_by_French_Immigrants.m4a",
         "durationSeconds": 3.2032
       },
       "options": [
@@ -4860,7 +4860,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "004 The province of Puntarenas is divided into 20 cantons",
-        "file": "audio/004 The province of Puntarenas is divided into 20 cantons.m4a",
+        "file": "audio/004_The_province_of_Puntarenas_is_divided_into_20_cantons.m4a",
         "durationSeconds": 4.004
       },
       "options": [
@@ -4894,7 +4894,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "005 Which of the following National Parks are not located in the province of Puntarenas",
-        "file": "audio/005 Which of the following National Parks are not located in the province of Puntarenas.m4a",
+        "file": "audio/005_Which_of_the_following_National_Parks_are_not_located_in_the_province_of_Puntarenas.m4a",
         "durationSeconds": 5.639
       },
       "options": [
@@ -4940,7 +4940,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "006 Isla de Coco is part of the province of Puntarenas",
-        "file": "audio/006 Isla de Coco is part of the province of Puntarenas.m4a",
+        "file": "audio/006_Isla_de_Coco_is_part_of_the_province_of_Puntarenas.m4a",
         "durationSeconds": 3.7037
       },
       "options": [
@@ -4974,7 +4974,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "007 The Province of Puntarenas is home to which of the following Indigenous Groups",
-        "file": "audio/007 The Province of Puntarenas is home to which of the following Indigenous Groups.m4a",
+        "file": "audio/007_The_Province_of_Puntarenas_is_home_to_which_of_the_following_Indigenous_Groups.m4a",
         "durationSeconds": 4.4044
       },
       "options": [
@@ -5020,7 +5020,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "008 Which of the following provinces does Puntarenas NOT border",
-        "file": "audio/008 Which of the following provinces does Puntarenas NOT border.m4a",
+        "file": "audio/008_Which_of_the_following_provinces_does_Puntarenas_NOT_border.m4a",
         "durationSeconds": 4.1375
       },
       "options": [
@@ -5066,7 +5066,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "009 The famous “Whale’s Tail” is located in Jaco Beach",
-        "file": "audio/009 The famous “Whale’s Tail” is located in Jaco Beach.m4a",
+        "file": "audio/009_The_famous_Whales_Tail_is_located_in_Jaco_Beach.m4a",
         "durationSeconds": 3.7371
       },
       "options": [
@@ -5100,7 +5100,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "010 Puntarenas has the smallest population of any province in Costa Rica",
-        "file": "audio/010 Puntarenas has the smallest population of any province in Costa Rica.m4a",
+        "file": "audio/010_Puntarenas_has_the_smallest_population_of_any_province_in_Costa_Rica.m4a",
         "durationSeconds": 4.6046
       },
       "options": [
@@ -5134,7 +5134,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "001 What is the capital of Guanacaste",
-        "file": "audio/001 What is the capital of Guanacaste.m4a",
+        "file": "audio/001_What_is_the_capital_of_Guanacaste.m4a",
         "durationSeconds": 2.3023
       },
       "options": [
@@ -5180,7 +5180,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "002 What is the base of the majority of the foods in Guanacaste",
-        "file": "audio/002 What is the base of the majority of the foods in Guanacaste.m4a",
+        "file": "audio/002_What_is_the_base_of_the_majority_of_the_foods_in_Guanacaste.m4a",
         "durationSeconds": 3.8705
       },
       "options": [
@@ -5226,7 +5226,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "003 What is the base of the majority of the foods in Guanacaste",
-        "file": "audio/003 What is the base of the majority of the foods in Guanacaste.m4a",
+        "file": "audio/003_What_is_the_base_of_the_majority_of_the_foods_in_Guanacaste.m4a",
         "durationSeconds": 5.6723
       },
       "options": [
@@ -5272,7 +5272,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "004 Which of the following cities is best known for its “Fiestas Tipicas",
-        "file": "audio/004 Which of the following cities is best known for its “Fiestas Tipicas.m4a",
+        "file": "audio/004_Which_of_the_following_cities_is_best_known_for_its_Fiestas_Tipicas.m4a",
         "durationSeconds": 4.1041
       },
       "options": [
@@ -5318,7 +5318,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "What is Monte Verde´s most famous attraction",
-        "file": "audio/What is Monte Verde´s most famous attraction.m4a",
+        "file": "audio/What_is_Monte_Verdes_most_famous_attraction.m4a",
         "durationSeconds": 3.2032
       },
       "options": [
@@ -5364,7 +5364,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "006 All of the following are beaches in Guanacaste except",
-        "file": "audio/006 All of the following are beaches in Guanacaste except.m4a",
+        "file": "audio/006_All_of_the_following_are_beaches_in_Guanacaste_except.m4a",
         "durationSeconds": 3.6703
       },
       "options": [
@@ -5410,7 +5410,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "007 Which of the following is considered the cultural center of Guanacaste",
-        "file": "audio/007 Which of the following is considered the cultural center of Guanacaste.m4a",
+        "file": "audio/007_Which_of_the_following_is_considered_the_cultural_center_of_Guanacaste.m4a",
         "durationSeconds": 4.4711
       },
       "options": [
@@ -5456,7 +5456,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "008 In what area of Guanacaste is the “Blue Zone” located",
-        "file": "audio/008 In what area of Guanacaste is the “Blue Zone” located.m4a",
+        "file": "audio/008_In_what_area_of_Guanacaste_is_the_Blue_Zone_located.m4a",
         "durationSeconds": 3.7371
       },
       "options": [
@@ -5502,7 +5502,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "009 When did Guanacaste officially become part of Costa Rica",
-        "file": "audio/009 When did Guanacaste officially become part of Costa Rica.m4a",
+        "file": "audio/009_When_did_Guanacaste_officially_become_part_of_Costa_Rica.m4a",
         "durationSeconds": 3.8038
       },
       "options": [
@@ -5548,7 +5548,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "010 What is the name of the indigenous tribe that once populated the majority of Guanacaste",
-        "file": "audio/010 What is the name of the indigenous tribe that once populated the majority of Guanacaste.m4a",
+        "file": "audio/010_What_is_the_name_of_the_indigenous_tribe_that_once_populated_the_majority_of_Guanacaste.m4a",
         "durationSeconds": 5.5389
       },
       "options": [
@@ -5594,7 +5594,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "001Is Limón located on the Pacific Coast",
-        "file": "audio/001Is Limón located on the Pacific Coast.m4a",
+        "file": "audio/001Is_Limon_located_on_the_Pacific_Coast.m4a",
         "durationSeconds": 2.6026
       },
       "options": [
@@ -5628,7 +5628,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "002. Are the stunning Talamanca Mountains Located at the southern end of Limon",
-        "file": "audio/002. Are the stunning Talamanca Mountains Located at the southern end of Limon.m4a",
+        "file": "audio/002._Are_the_stunning_Talamanca_Mountains_Located_at_the_southern_end_of_Limon.m4a",
         "durationSeconds": 4.5379
       },
       "options": [
@@ -5662,7 +5662,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "003. Limón has its own airport",
-        "file": "audio/003. Limón has its own airport.m4a",
+        "file": "audio/003._Limon_has_its_own_airport.m4a",
         "durationSeconds": 2.2022
       },
       "options": [
@@ -5696,7 +5696,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "004. Tortuguero National Park is located in Limón",
-        "file": "audio/004. Tortuguero National Park is located in Limón.m4a",
+        "file": "audio/004._Tortuguero_National_Park_is_located_in_Limon.m4a",
         "durationSeconds": 3.3367
       },
       "options": [
@@ -5730,7 +5730,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "005 Limon is consider",
-        "file": "audio/005 Limon is consider.m4a",
+        "file": "audio/005_Limon_is_consider.m4a",
         "durationSeconds": 11.8118
       },
       "options": [
@@ -5764,7 +5764,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "006 fauna cahuita",
-        "file": "audio/006 fauna cahuita.m4a",
+        "file": "audio/006_fauna_cahuita.m4a",
         "durationSeconds": 4.0707
       },
       "options": [
@@ -5846,7 +5846,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "007 What sports can you practice in Limón",
-        "file": "audio/007 What sports can you practice in Limón.m4a",
+        "file": "audio/007_What_sports_can_you_practice_in_Limon.m4a",
         "durationSeconds": 2.2689
       },
       "options": [
@@ -5892,7 +5892,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "008. Identify which one of the following is an important event in Limón",
-        "file": "audio/008. Identify which one of the following is an important event in Limón.m4a",
+        "file": "audio/008._Identify_which_one_of_the_following_is_an_important_event_in_Limon.m4a",
         "durationSeconds": 4.1041
       },
       "options": [
@@ -5932,7 +5932,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "009. Which of the following are famous beaches in Limón",
-        "file": "audio/009. Which of the following are famous beaches in Limón.m4a",
+        "file": "audio/009._Which_of_the_following_are_famous_beaches_in_Limon.m4a",
         "durationSeconds": 3.0698
       },
       "options": [
@@ -5978,7 +5978,7 @@
       "scoringFormula": "score = (selectedCorrect * 1) + (selectedIncorrect * -1); passes if score >= minScore",
       "questionAudio": {
         "clipName": "Mark the typical dishes form Limón that you have tasted",
-        "file": "audio/Mark the typical dishes form Limón that you have tasted.m4a",
+        "file": "audio/Mark_the_typical_dishes_form_Limon_that_you_have_tasted.m4a",
         "durationSeconds": 5.4054
       },
       "options": [

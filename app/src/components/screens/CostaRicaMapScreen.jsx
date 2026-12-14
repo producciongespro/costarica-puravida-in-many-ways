@@ -32,7 +32,7 @@ export default function CostaRicaMapScreen() {
   const [activeQuiz, setActiveQuiz] = useState(null); // { province, question }
 
   useEffect(() => {
-    playMusic(1); // audio/Tema del juego 2.m4a
+    playMusic(1); // audio/Tema_del_juego_2.m4a
   }, [playMusic]);
 
   const playProvinceWelcome = (province) => {
@@ -216,7 +216,7 @@ export default function CostaRicaMapScreen() {
           <div
             className="w-full max-w-md rounded-3xl border-4 border-amber-300 bg-[#23649e] p-6 text-center shadow-2xl text-white"
             style={{
-              backgroundImage: `url("${assetUrl('sprites/fondo 1.png')}")`,
+              backgroundImage: `url("${assetUrl('sprites/fondo_1.png')}")`,
               backgroundSize: 'cover'
             }}
           >

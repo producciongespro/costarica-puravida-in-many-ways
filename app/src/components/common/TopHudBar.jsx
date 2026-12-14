@@ -108,7 +108,7 @@ export default function TopHudBar({ extraHudContent = null }) {
         ) : (
           <div className="flex items-center gap-2 min-w-0">
             <img
-              src={assetUrl('sprites/Logo Costa Rica Final copy.png')}
+              src={assetUrl('sprites/Logo_Costa_Rica_Final_copy.png')}
               alt="Costa Rica Pura Vida"
               className="w-8 h-8 object-contain shrink-0 drop-shadow"
             />

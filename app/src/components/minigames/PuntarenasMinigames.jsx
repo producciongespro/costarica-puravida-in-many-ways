@@ -33,17 +33,17 @@ export function ManuelAntonioGame({ minigame, character, onComplete, playSfx, pl
   const canopyClues = [
     {
       treeId: 2,
-      audio: 'audio/OK GUARDA PARQUES (al inicio del tercer room) 004.m4a',
+      audio: 'audio/OK_GUARDA_PARQUES_al_inicio_del_tercer_room_004.m4a',
       clue: 'Park Ranger: "Look carefully at Tree #2 — the tall cecropia tree in the middle next to the palm tree! A White-Faced Capuchin Monkey is hiding there with your camera!"'
     },
     {
       treeId: 4,
-      audio: 'audio/OK GUARDA PARQUES (al inicio del tercer room) 005.m4a',
+      audio: 'audio/OK_GUARDA_PARQUES_al_inicio_del_tercer_room_005.m4a',
       clue: 'Park Ranger: "Great photo! Now look at Tree #4 on the far right side by the hibiscus flowers to photograph the Three-Toed Sloth & Squirrel Monkey!"'
     },
     {
       treeId: 1,
-      audio: 'audio/OK GUARDA PARQUES (al inicio del tercer room) 008.m4a',
+      audio: 'audio/OK_GUARDA_PARQUES_al_inicio_del_tercer_room_008.m4a',
       clue: 'Park Ranger: "One last wildlife photo! Check Tree #1 on the left near the mangrove trail!"'
     }
   ];

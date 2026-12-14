@@ -195,7 +195,7 @@ export function BarraHondaCavernsGame({ minigame, character, onComplete, playSfx
 
 /**
  * 2. GN_Buceo - Playas del Coco Scuba Diving Marine Photography (Guanacaste)
- * Photograph marine wildlife using sfx 40 (Camara V4.m4a)!
+ * Photograph marine wildlife using sfx 40 (Camara_V4.m4a)!
  * Scoring: Shark = +3 pts, Manta Ray = +2 pts, Tropical Reef Fish = +1 pt. Avoid Jellyfish (-2 pts)!
  * Target: 18 Photo Points to earn the Guanacaste Scuba Star!
  */
@@ -295,7 +295,7 @@ export function ScubaDivingGame({ minigame, onComplete, playSfx }) {
     if (doneRef.current) return;
 
     if (c.pts > 0) {
-      playSfx(40); // Camara V4.m4a camera shutter sound!
+      playSfx(40); // Camara_V4.m4a camera shutter sound!
       setFlashEffect(true);
       setTimeout(() => setFlashEffect(false), 180);
 

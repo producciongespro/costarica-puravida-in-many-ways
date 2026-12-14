@@ -103,7 +103,7 @@ export default function PopQuizModal({ province, question, onPass, onFail, onCan
       <div
         className="w-full max-w-2xl rounded-3xl border-4 border-amber-300 bg-[#23649e] p-6 sm:p-7 shadow-2xl text-white"
         style={{
-          backgroundImage: `url("${assetUrl('sprites/fondo 1.png')}")`,
+          backgroundImage: `url("${assetUrl('sprites/fondo_1.png')}")`,
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}

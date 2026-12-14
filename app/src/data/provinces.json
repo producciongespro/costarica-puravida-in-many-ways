@@ -10,7 +10,7 @@
     "starPieceLeft": "sprites/star_left.png",
     "starPieceCenter": "sprites/star_center.png",
     "starPieceRight": "sprites/star_right.png",
-    "modalBackground": "sprites/fondo 1.png",
+    "modalBackground": "sprites/fondo_1.png",
     "primaryButton": "sprites/boton_2.png",
     "secondaryButton": "sprites/boton_3.png",
     "checkboxBackground": "sprites/UISprite.png",
@@ -48,10 +48,10 @@
       "nameEn": "San José",
       "welcomeTitle": "Welcome to San José!",
       "isStartingProvince": true,
-      "coatOfArmsSprite": "sprites/EscudoSanJosé.png",
+      "coatOfArmsSprite": "sprites/EscudoSanJose.png",
       "mapHitboxSprite": "sprites/mapPack_spritesheet_74.png",
       "mapBackgroundSprite": "sprites/mapa_cr2.png",
-      "panelBackgroundSprite": "sprites/fondo 1.png",
+      "panelBackgroundSprite": "sprites/fondo_1.png",
       "mapCoordinates": {
         "anchoredPosition": [
           -46.9,
@@ -74,19 +74,19 @@
         "female": {
           "soundIndex": 53,
           "clipName": "welcome san jose fem",
-          "file": "audio/welcome san jose fem.m4a",
+          "file": "audio/welcome_san_jose_fem.m4a",
           "durationSeconds": 1.5699
         },
         "male": {
           "soundIndex": 52,
           "clipName": "welcome san jose male",
-          "file": "audio/welcome san jose male.m4a",
+          "file": "audio/welcome_san_jose_male.m4a",
           "durationSeconds": 1.401
         }
       },
       "ambientMusic": {
         "mapMusicIndex": 1,
-        "mapMusicFile": "audio/Tema del juego 2.m4a"
+        "mapMusicFile": "audio/Tema_del_juego_2.m4a"
       },
       "culturalDescriptionEn": "San José is the capital and most populated province of Costa Rica, located in the Central Valley. Surrounded by lush coffee plantations, cloud forests, and mountain rivers like the Reventazón and Pacuare, it is home to architectural landmarks such as the National Theater, the Pre-Columbian Gold Museum (Museo del Oro Precolombino), and Chirripó National Park.",
       "culturalDescriptionEs": "San José es la capital y la provincia más poblada de Costa Rica, ubicada en el Valle Central. Rodeada de cafetales, bosques nubosos y ríos de montaña, alberga el Teatro Nacional, el Museo del Oro Precolombino y el Parque Nacional Chirripó.",
@@ -148,7 +148,7 @@
       "coatOfArmsSprite": "sprites/EscudoHeredia.png",
       "mapHitboxSprite": "sprites/mapPack_spritesheet_60.png",
       "mapBackgroundSprite": "sprites/mapa_cr2.png",
-      "panelBackgroundSprite": "sprites/fondo 1.png",
+      "panelBackgroundSprite": "sprites/fondo_1.png",
       "mapCoordinates": {
         "anchoredPosition": [
           24.71,
@@ -167,19 +167,19 @@
         "female": {
           "soundIndex": 59,
           "clipName": "welcome heredia fem",
-          "file": "audio/welcome heredia fem.m4a",
+          "file": "audio/welcome_heredia_fem.m4a",
           "durationSeconds": 1.6097
         },
         "male": {
           "soundIndex": 58,
           "clipName": "welcome heredia male",
-          "file": "audio/welcome heredia male.m4a",
+          "file": "audio/welcome_heredia_male.m4a",
           "durationSeconds": 1.4308
         }
       },
       "ambientMusic": {
         "mapMusicIndex": 1,
-        "mapMusicFile": "audio/Tema del juego 2.m4a"
+        "mapMusicFile": "audio/Tema_del_juego_2.m4a"
       },
       "culturalDescriptionEn": "Known as \"The City of Flowers\" (La Ciudad de las Flores), Heredia is famous for its vibrant floriculture, historic adobe architecture, traditional Barva masquerade parades (Mascaradas), Barva Volcano, Braulio Carrillo National Park, and La Paz Waterfall Gardens.",
       "culturalDescriptionEs": "Conocida como \"La Ciudad de las Flores\", Heredia destaca por su floricultura, sus tradicionales mascaradas de Barva, el Volcán Barva, el Parque Nacional Braulio Carrillo y las cataratas de La Paz.",
@@ -212,7 +212,7 @@
           "introSceneName": "HD_Entregar_Flores_Intro",
           "gameSceneIndex": 30,
           "gameSceneName": "HD_Entregar_Flores",
-          "bannerSprite": "sprites/Floristeria Daniela Rose.png"
+          "bannerSprite": "sprites/Floristeria_Daniela_Rose.png"
         },
         {
           "id": "HD_Mountainbike",
@@ -241,7 +241,7 @@
       "coatOfArmsSprite": "sprites/EscudoCartago.png",
       "mapHitboxSprite": "sprites/mapPack_spritesheet_18.png",
       "mapBackgroundSprite": "sprites/mapa_cr2.png",
-      "panelBackgroundSprite": "sprites/fondo 1.png",
+      "panelBackgroundSprite": "sprites/fondo_1.png",
       "mapCoordinates": {
         "anchoredPosition": [
           102.8,
@@ -260,19 +260,19 @@
         "female": {
           "soundIndex": 51,
           "clipName": "welcome to cartago fem",
-          "file": "audio/welcome to cartago fem.m4a",
+          "file": "audio/welcome_to_cartago_fem.m4a",
           "durationSeconds": 1.5898
         },
         "male": {
           "soundIndex": 50,
           "clipName": "welcome to cartago male",
-          "file": "audio/welcome to cartago male.m4a",
+          "file": "audio/welcome_to_cartago_male.m4a",
           "durationSeconds": 1.406
         }
       },
       "ambientMusic": {
         "mapMusicIndex": 1,
-        "mapMusicFile": "audio/Tema del juego 2.m4a"
+        "mapMusicFile": "audio/Tema_del_juego_2.m4a"
       },
       "culturalDescriptionEn": "Cartago was the first capital of Costa Rica until 1823. Nestled in the fertile Orosi and Guarco valleys, it is home to the majestic Irazú and Turrialba volcanoes, the historic Sanatorio Carlos Durán, the Guayabo National Monument, and the Basilica of Our Lady of the Angels.",
       "culturalDescriptionEs": "Cartago fue la antigua capital colonial de Costa Rica. Ubicada entre fértiles valles montañosos, alberga los volcanes Irazú y Turrialba, el histórico Sanatorio Carlos Durán, el Monumento Nacional Guayabo y la Basílica de Nuestra Señora de los Ángeles.",
@@ -334,7 +334,7 @@
       "coatOfArmsSprite": "sprites/EscudoAlajuela.png",
       "mapHitboxSprite": "sprites/mapPack_spritesheet_46.png",
       "mapBackgroundSprite": "sprites/mapa_cr2.png",
-      "panelBackgroundSprite": "sprites/fondo 1.png",
+      "panelBackgroundSprite": "sprites/fondo_1.png",
       "mapCoordinates": {
         "anchoredPosition": [
           -83.1,
@@ -353,19 +353,19 @@
         "female": {
           "soundIndex": 49,
           "clipName": "welcome alajuela fem",
-          "file": "audio/welcome alajuela fem.m4a",
+          "file": "audio/welcome_alajuela_fem.m4a",
           "durationSeconds": 1.6395
         },
         "male": {
           "soundIndex": 48,
           "clipName": "welcome alajuela male",
-          "file": "audio/welcome alajuela male.m4a",
+          "file": "audio/welcome_alajuela_male.m4a",
           "durationSeconds": 1.5451
         }
       },
       "ambientMusic": {
         "mapMusicIndex": 1,
-        "mapMusicFile": "audio/Tema del juego 2.m4a"
+        "mapMusicFile": "audio/Tema_del_juego_2.m4a"
       },
       "culturalDescriptionEn": "Known as the \"City of Mangoes\" and birthplace of national hero Juan Santamaría, Alajuela encompasses diverse landscapes including Arenal Volcano, Poás Volcano, Laguna del Hule, Caño Negro Wildlife Refuge, La Fortuna Waterfall, and the artisan town of Sarchí famous for its colorful painted oxcarts.",
       "culturalDescriptionEs": "Conocida como la \"Ciudad de los Mangos\" y cuna del héroe nacional Juan Santamaría, Alajuela abarca el Volcán Arenal, el Volcán Poás, la Laguna del Hule, el Refugio Caño Negro y la cuna de la artesanía costarricense en Sarchí.",
@@ -427,7 +427,7 @@
       "coatOfArmsSprite": "sprites/EscudoPuntarenas.png",
       "mapHitboxSprite": "sprites/mapPack_spritesheet_32.png",
       "mapBackgroundSprite": "sprites/mapa_cr2.png",
-      "panelBackgroundSprite": "sprites/fondo 1.png",
+      "panelBackgroundSprite": "sprites/fondo_1.png",
       "mapCoordinates": {
         "anchoredPosition": [
           218.3,
@@ -446,19 +446,19 @@
         "female": {
           "soundIndex": 55,
           "clipName": "welcome puntarenas fem",
-          "file": "audio/welcome puntarenas fem.m4a",
+          "file": "audio/welcome_puntarenas_fem.m4a",
           "durationSeconds": 1.5898
         },
         "male": {
           "soundIndex": 54,
           "clipName": "welcome puntarenas male",
-          "file": "audio/welcome puntarenas male.m4a",
+          "file": "audio/welcome_puntarenas_male.m4a",
           "durationSeconds": 1.9277
         }
       },
       "ambientMusic": {
         "mapMusicIndex": 1,
-        "mapMusicFile": "audio/Tema del juego 2.m4a"
+        "mapMusicFile": "audio/Tema_del_juego_2.m4a"
       },
       "culturalDescriptionEn": "Stretching along most of Costa Rica’s Pacific coast, Puntarenas is renowned for the Paseo de los Turistas and its iconic \"Churchill\" snow cones, Manuel Antonio National Park, the Tárcoles River crocodile habitat, Monteverde Cloud Forest, Corcovado National Park, and Cocos Island.",
       "culturalDescriptionEs": "Extendida a lo largo de la costa pacífica costarricense, Puntarenas es famosa por el Paseo de los Turistas y su tradicional \"Churchill\", el Parque Nacional Manuel Antonio, el río Tárcoles, el Bosque Nuboso de Monteverde y la Isla del Coco.",
@@ -520,7 +520,7 @@
       "coatOfArmsSprite": "sprites/EscudoGuanacaste.png",
       "mapHitboxSprite": "sprites/mapPack_spritesheet_31.png",
       "mapBackgroundSprite": "sprites/mapa_cr2.png",
-      "panelBackgroundSprite": "sprites/fondo 1.png",
+      "panelBackgroundSprite": "sprites/fondo_1.png",
       "mapCoordinates": {
         "anchoredPosition": [
           -309.6,
@@ -539,19 +539,19 @@
         "female": {
           "soundIndex": 61,
           "clipName": "welcome guanacaste fem",
-          "file": "audio/welcome guanacaste fem.m4a",
+          "file": "audio/welcome_guanacaste_fem.m4a",
           "durationSeconds": 1.6892
         },
         "male": {
           "soundIndex": 60,
           "clipName": "welcome guanacaste male",
-          "file": "audio/welcome guanacaste male.m4a",
+          "file": "audio/welcome_guanacaste_male.m4a",
           "durationSeconds": 1.5923
         }
       },
       "ambientMusic": {
         "mapMusicIndex": 1,
-        "mapMusicFile": "audio/Tema del juego 2.m4a"
+        "mapMusicFile": "audio/Tema_del_juego_2.m4a"
       },
       "culturalDescriptionEn": "Located in northwestern Costa Rica, Guanacaste is celebrated for its tropical dry forests, golden Pacific beaches like Tamarindo and Playas del Coco, world-class surfing and scuba diving, the limestone caverns of Barra Honda National Park, Rincón de la Vieja Volcano, and rich \"Sabanero\" (cowboy) folklore and marimba music.",
       "culturalDescriptionEs": "Ubicada en el noroeste del país, Guanacaste destaca por su bosque tropical seco, playas como Tamarindo y Playas del Coco, el Parque Nacional Barra Honda y sus cavernas, el Volcán Rincón de la Vieja y su rica tradición cultural sabanera.",
@@ -613,7 +613,7 @@
       "coatOfArmsSprite": "sprites/EscudoLimon.png",
       "mapHitboxSprite": "sprites/mapPack_spritesheet_17.png",
       "mapBackgroundSprite": "sprites/mapa_cr2.png",
-      "panelBackgroundSprite": "sprites/fondo 1.png",
+      "panelBackgroundSprite": "sprites/fondo_1.png",
       "mapCoordinates": {
         "anchoredPosition": [
           167.6,
@@ -632,19 +632,19 @@
         "female": {
           "soundIndex": 57,
           "clipName": "welcome limon fem",
-          "file": "audio/welcome limon fem.m4a",
+          "file": "audio/welcome_limon_fem.m4a",
           "durationSeconds": 1.3911
         },
         "male": {
           "soundIndex": 56,
           "clipName": "welcome limon male",
-          "file": "audio/welcome limon male.m4a",
+          "file": "audio/welcome_limon_male.m4a",
           "durationSeconds": 1.4507
         }
       },
       "ambientMusic": {
         "mapMusicIndex": 1,
-        "mapMusicFile": "audio/Tema del juego 2.m4a"
+        "mapMusicFile": "audio/Tema_del_juego_2.m4a"
       },
       "culturalDescriptionEn": "Spanning the entire Caribbean coast of Costa Rica, Limón is a vibrant multicultural province shaped by Afro-Caribbean and Indigenous Bribri and Cabécar heritage. It is famous for its Afro-Caribbean cuisine (Rice and Beans, Rondón, Patty, Pan Bon, Agua de Sapo), Calypso music, Cahuita Coral Reefs, and the canals and sea turtle nesting beaches of Tortuguero National Park.",
       "culturalDescriptionEs": "A lo largo de toda la costa caribeña de Costa Rica, Limón es una provincia multicultural con una rica herencia afrocaribeña e indígena Bribri y Cabécar, famosa por su gastronomía caribeña, el calipso, el Parque Nacional Cahuita y los canales y playas de desove de tortugas en Tortuguero.",
@@ -665,7 +665,7 @@
           "introSceneName": "Lm_Cocina_Intro",
           "gameSceneIndex": 36,
           "gameSceneName": "Lm_Cocina",
-          "bannerSprite": "sprites/Negra Juego de Cocinar_0.png"
+          "bannerSprite": "sprites/Negra_Juego_de_Cocinar_0.png"
         },
         {
           "id": "LM_Tortuguero",

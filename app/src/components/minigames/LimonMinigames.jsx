@@ -12,14 +12,14 @@ export function CaribbeanCuisineGame({ minigame, onComplete, playSfx, playVoiceo
     {
       id: 0,
       name: 'Agua de Sapo',
-      dishSprite: 'sprites/Recetas e ingredientes_1.png',
+      dishSprite: 'sprites/Recetas_e_ingredientes_1.png',
       requiredIngredients: ['Water', 'Brown cane sugar', 'Ginger', 'Lemon juice'],
       culturalDescription: 'Refreshing spiced ginger, lemon, and raw cane sugar drink from Limón.'
     },
     {
       id: 1,
       name: 'Caribbean Rice and Bean',
-      dishSprite: 'sprites/Recetas e ingredientes_2.png',
+      dishSprite: 'sprites/Recetas_e_ingredientes_2.png',
       requiredIngredients: [
         'Red beans',
         'Water',
@@ -354,7 +354,7 @@ export function CaribbeanCuisineGame({ minigame, onComplete, playSfx, playVoiceo
 
 /**
  * 2. LM_Tortuguero - Tortuguero Canal Boat & Manatee Search (Limón)
- * Navigate the Tortuguero canals (sfx 45 Motor Bote.m4a) with a 5.0s Nitro Boost,
+ * Navigate the Tortuguero canals (sfx 45 Motor_Bote.m4a) with a 5.0s Nitro Boost,
  * dodging floating river logs and collecting canal coins until finding the West Indian Manatee!
  */
 export function TortugueroBoatGame({ minigame, character, onComplete, playSfx }) {
@@ -377,7 +377,7 @@ export function TortugueroBoatGame({ minigame, character, onComplete, playSfx })
 
   const activateNitro = () => {
     if (nitroActive || nitroCooldown > 0 || doneRef.current) return;
-    playSfx(45); // Motor Bote.m4a
+    playSfx(45); // Motor_Bote.m4a
     setNitroActive(true);
     setTimeout(() => {
       setNitroActive(false);
@@ -544,7 +544,7 @@ export function TortugueroBoatGame({ minigame, character, onComplete, playSfx })
                 }`}
               >
                 <img
-                  src={assetUrl('sprites/bote down_0.png')}
+                  src={assetUrl('sprites/bote_down_0.png')}
                   alt="Boat"
                   className="w-7 h-7 object-contain"
                   onError={(e) => {

@@ -27,28 +27,28 @@ export function CoffeeFarmingGame({ minigame, character, onComplete, playSfx, pl
     const rand = Math.random();
     let type = 'red';
     let points = 10;
-    let sprite = 'sprites/Tilemap_cafetal_32x32 V2_51.png';
+    let sprite = 'sprites/Tilemap_cafetal_32x32_V2_51.png';
     let label = 'Ripe Red (+10)';
 
     if (rand < 0.48) {
       type = 'red';
       points = 10;
-      sprite = 'sprites/Tilemap_cafetal_32x32 V2_51.png';
+      sprite = 'sprites/Tilemap_cafetal_32x32_V2_51.png';
       label = 'Ripe Red (+10)';
     } else if (rand < 0.72) {
       type = 'yellow';
       points = 5;
-      sprite = 'sprites/Tilemap_cafetal_32x32 V2_57.png';
+      sprite = 'sprites/Tilemap_cafetal_32x32_V2_57.png';
       label = 'Semi-Ripe Yellow (+5)';
     } else if (rand < 0.88) {
       type = 'green';
       points = -5;
-      sprite = 'sprites/Tilemap_cafetal_32x32 V2_64.png';
+      sprite = 'sprites/Tilemap_cafetal_32x32_V2_64.png';
       label = 'Unripe Green (-5)';
     } else {
       type = 'black';
       points = -5;
-      sprite = 'sprites/Tilemap_cafetal_32x32 V2_65.png';
+      sprite = 'sprites/Tilemap_cafetal_32x32_V2_65.png';
       label = 'Overripe Black (-5)';
     }
 
@@ -181,7 +181,7 @@ export function CoffeeFarmingGame({ minigame, character, onComplete, playSfx, pl
                 : 'bg-emerald-900/80 border-emerald-400 text-emerald-100'
             }`}
           >
-            <img src={assetUrl('sprites/Tilemap_cafetal_32x32 V2_44.png')} alt="Basket" className="w-6 h-6 object-contain" />
+            <img src={assetUrl('sprites/Tilemap_cafetal_32x32_V2_44.png')} alt="Basket" className="w-6 h-6 object-contain" />
             <span className="font-bold text-xs">
               Basket: {basketCount}/{MAX_BASKET} ({basketPoints >= 0 ? `+${basketPoints}` : basketPoints} pts)
             </span>
@@ -222,16 +222,16 @@ export function CoffeeFarmingGame({ minigame, character, onComplete, playSfx, pl
           {/* Legend overlay bottom-left */}
           <div className="absolute bottom-2 left-2 bg-slate-950/85 backdrop-blur-sm border border-white/20 rounded-xl p-2 flex items-center gap-3 text-[11px] text-white z-10">
             <span className="flex items-center gap-1 text-red-300 font-bold">
-              <img src={assetUrl('sprites/Tilemap_cafetal_32x32 V2_51.png')} alt="Red" className="w-4 h-4 object-contain" /> +10
+              <img src={assetUrl('sprites/Tilemap_cafetal_32x32_V2_51.png')} alt="Red" className="w-4 h-4 object-contain" /> +10
             </span>
             <span className="flex items-center gap-1 text-amber-300 font-bold">
-              <img src={assetUrl('sprites/Tilemap_cafetal_32x32 V2_57.png')} alt="Yellow" className="w-4 h-4 object-contain" /> +5
+              <img src={assetUrl('sprites/Tilemap_cafetal_32x32_V2_57.png')} alt="Yellow" className="w-4 h-4 object-contain" /> +5
             </span>
             <span className="flex items-center gap-1 text-emerald-300 font-bold">
-              <img src={assetUrl('sprites/Tilemap_cafetal_32x32 V2_64.png')} alt="Green" className="w-4 h-4 object-contain" /> -5
+              <img src={assetUrl('sprites/Tilemap_cafetal_32x32_V2_64.png')} alt="Green" className="w-4 h-4 object-contain" /> -5
             </span>
             <span className="flex items-center gap-1 text-slate-300 font-bold">
-              <img src={assetUrl('sprites/Tilemap_cafetal_32x32 V2_65.png')} alt="Black" className="w-4 h-4 object-contain" /> -5
+              <img src={assetUrl('sprites/Tilemap_cafetal_32x32_V2_65.png')} alt="Black" className="w-4 h-4 object-contain" /> -5
             </span>
           </div>
 
@@ -289,7 +289,7 @@ export function CoffeeFarmingGame({ minigame, character, onComplete, playSfx, pl
             } ${deliverAnim ? 'scale-110 ring-4 ring-amber-400' : ''}`}
           >
             <img
-              src={assetUrl('sprites/Tilemap_cafetal_32x32 V2_18.png')}
+              src={assetUrl('sprites/Tilemap_cafetal_32x32_V2_18.png')}
               alt="Recibidor"
               className="w-24 h-24 object-contain drop-shadow-lg"
             />
@@ -301,7 +301,7 @@ export function CoffeeFarmingGame({ minigame, character, onComplete, playSfx, pl
           {/* Current Harvester Basket Preview */}
           <div className="w-full bg-slate-900/90 rounded-xl p-2.5 border border-white/10 text-center">
             <img
-              src={assetUrl('sprites/Tilemap_cafetal_32x32 V2_44.png')}
+              src={assetUrl('sprites/Tilemap_cafetal_32x32_V2_44.png')}
               alt="Player Basket"
               className="w-14 h-14 mx-auto object-contain"
             />
@@ -334,10 +334,10 @@ export function GoldMuseumGame({ minigame, onComplete, playSfx, playVoiceover })
       npc: 'Maricela (Museum Guide)',
       portrait: 'sprites/female01_0.png',
       artifactSprite: 'sprites/OroRotulo.png',
-      audio: 'audio/MASTER MUSEO ORO TICO4NPC 002.m4a',
+      audio: 'audio/MASTER_MUSEO_ORO_TICO4NPC_002.m4a',
       dialogue:
         'First let me tell you a little bit about our history. The Pre-Columbian Gold Museum is located inside a subterranean building underneath the "Plaza de la Cultura", and is owned by the Banco Central de Costa Rica.',
-      extraAudio: 'audio/MASTER MUSEO ORO TICO4NPC 006.m4a',
+      extraAudio: 'audio/MASTER_MUSEO_ORO_TICO4NPC_006.m4a',
       extraText:
         'Here are preserved more than 1,600 artifacts of pre-Columbian gold dating from 500 AD to 1500 AD!',
       question: 'Where is the Pre-Columbian Gold Museum located and who owns it?',
@@ -352,11 +352,11 @@ export function GoldMuseumGame({ minigame, onComplete, playSfx, playVoiceover })
       title: 'Room 2: Metallurgy & Animal Symbolism',
       npc: 'Indigenous Goldsmith',
       portrait: 'sprites/male01_6.png',
-      artifactSprite: 'sprites/Objetos para integrar en UNITY 1_1.png',
-      audio: 'audio/MASTER MUSEO ORO TICO3NPC 001.m4a',
+      artifactSprite: 'sprites/Objetos_para_integrar_en_UNITY_1_1.png',
+      audio: 'audio/MASTER_MUSEO_ORO_TICO3NPC_001.m4a',
       dialogue:
         'Look at that frog-shaped gold badge! In Pre-Columbian Costa Rican culture, each animal symbol — such as frogs, eagles, jaguars, and alligators — had a sacred spiritual and social meaning.',
-      extraAudio: 'audio/MASTER MUSEO ORO TICO1NPC 001.m4a',
+      extraAudio: 'audio/MASTER_MUSEO_ORO_TICO1NPC_001.m4a',
       extraText:
         'Gold pieces were worn by shamans and caciques (chiefs) as emblems of rank, cosmology, and harmony with nature.',
       question: 'What did animal-shaped gold badges (like the golden frog) represent in Pre-Columbian culture?',
@@ -370,12 +370,12 @@ export function GoldMuseumGame({ minigame, onComplete, playSfx, playVoiceover })
       id: 2,
       title: 'Room 3: El Guerrero & Chamanismo Gallery',
       npc: 'Museum Curator',
-      portrait: 'sprites/Objetos para integrar en UNITY 1_11.png',
-      artifactSprite: 'sprites/Objetos para integrar en UNITY 1_12.png',
-      audio: 'audio/MASTER MUSEO ORO TICO2NPC 001 V3.m4a',
+      portrait: 'sprites/Objetos_para_integrar_en_UNITY_1_11.png',
+      artifactSprite: 'sprites/Objetos_para_integrar_en_UNITY_1_12.png',
+      audio: 'audio/MASTER_MUSEO_ORO_TICO2NPC_001_V3.m4a',
       dialogue:
         'This gallery showcases life-size Pre-Columbian gold warriors ("El Guerrero") and intricate breastplates (pectorales) crafted between 500 AD and 1500 AD.',
-      extraAudio: 'audio/MASTER MUSEO ORO TICO2NPC 003.m4a',
+      extraAudio: 'audio/MASTER_MUSEO_ORO_TICO2NPC_003.m4a',
       extraText:
         'And today these extraordinary craft works are guarded by the museums of the Central Bank for all visitors to admire.',
       question: 'Approximately how many Pre-Columbian gold artifacts are preserved in this museum?',
@@ -391,10 +391,10 @@ export function GoldMuseumGame({ minigame, onComplete, playSfx, playVoiceover })
       npc: 'Maricela (Museum Guide)',
       portrait: 'sprites/female01_0.png',
       artifactSprite: 'sprites/es-moneda.png',
-      audio: 'audio/MASTER MUSEO ORO LOCUTOR 001.m4a',
+      audio: 'audio/MASTER_MUSEO_ORO_LOCUTOR_001.m4a',
       dialogue:
         'Welcome to the Numismatic Room! Here you can see the history of Costa Rican coins and bills, including the first coin of 1825 and coffee tokens ("boletos de café"). Have you completed your tour in the museum?',
-      extraAudio: 'audio/MASTER MUSEO ORO LOCUTOR 002.m4a',
+      extraAudio: 'audio/MASTER_MUSEO_ORO_LOCUTOR_002.m4a',
       extraText:
         'Complete this final room verification to earn your Gold Museum Star Piece and 1,500 coins!',
       question: 'Besides Pre-Columbian gold, what else is exhibited in the subterranean museum complex?',
@@ -771,7 +771,7 @@ export function WhitewaterRaftingGame({ minigame, character, onComplete, playSfx
             sprite: isCoin
               ? 'sprites/moneda.png'
               : Math.random() < 0.5
-              ? 'sprites/Personajes principales_10.png'
+              ? 'sprites/Personajes_principales_10.png'
               : 'sprites/Mushroom.png'
           });
         }
@@ -852,7 +852,7 @@ export function WhitewaterRaftingGame({ minigame, character, onComplete, playSfx
                     alt={character}
                     className="w-8 h-8 object-contain"
                     onError={(e) => {
-                      e.currentTarget.src = assetUrl('sprites/bote down_0.png');
+                      e.currentTarget.src = assetUrl('sprites/bote_down_0.png');
                     }}
                   />
                   <span className="font-display text-[10px] text-slate-950 uppercase">Raft</span>

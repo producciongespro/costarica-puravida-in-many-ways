@@ -20,7 +20,7 @@ export default function SplashScreen({ onFinish }) {
       style={{ backgroundColor: '#000000' }}
     >
       <img
-        src={assetUrl('textures/Logo Costa Rica Loading B.png')}
+        src={assetUrl('textures/Logo_Costa_Rica_Loading_B.png')}
         alt="Costa Rica Pura Vida in Many Ways"
         className="w-72 sm:w-96 md:w-[440px] max-w-[82vw] max-h-[75vh] object-contain splash-logo-zoom"
         draggable={false}

@@ -34,7 +34,7 @@ function normalizeCharacterFromStorage(val) {
 }
 
 export function GameProvider({ children }) {
-  const { playSfx } = useAudio();
+  const { playSfx, stopVoice } = useAudio();
 
   // Core Persistent State (100% compatible with original CRPVMW_* localStorage keys)
   const [coins, setCoinsState] = useState(() => {
@@ -233,37 +233,43 @@ export function GameProvider({ children }) {
   // Navigation helpers
   const navigateTo = useCallback(
     (screenName) => {
+      stopVoice();
       setPreviousScreen(currentScreen);
       setCurrentScreen(screenName);
       setShowPauseMenu(false);
       setShowCancelGameModal(false);
     },
-    [currentScreen]
+    [currentScreen, stopVoice]
   );
 
-  const launchMinigame = useCallback((minigameId, skipIntro = false) => {
-    const allGames = [
-      ...(minigamesData.minigames || []),
-      ...(minigamesData.legacyAndSiblingMinigames || [])
-    ];
-    const found = allGames.find((m) => m.id === minigameId);
-    if (!found) return;
-    setActiveMinigameId(minigameId);
-    const hasIntro = Array.isArray(found.introDialogues) && found.introDialogues.length > 0;
-    setMinigamePhase(skipIntro || !hasIntro ? 'play' : 'intro');
-    setActiveProvinceHub(null);
-    setCurrentScreen('Minigame');
-    setShowPauseMenu(false);
-    setShowCancelGameModal(false);
-  }, []);
+  const launchMinigame = useCallback(
+    (minigameId, skipIntro = false) => {
+      const allGames = [
+        ...(minigamesData.minigames || []),
+        ...(minigamesData.legacyAndSiblingMinigames || [])
+      ];
+      const found = allGames.find((m) => m.id === minigameId);
+      if (!found) return;
+      stopVoice();
+      setActiveMinigameId(minigameId);
+      const hasIntro = Array.isArray(found.introDialogues) && found.introDialogues.length > 0;
+      setMinigamePhase(skipIntro || !hasIntro ? 'play' : 'intro');
+      setActiveProvinceHub(null);
+      setCurrentScreen('Minigame');
+      setShowPauseMenu(false);
+      setShowCancelGameModal(false);
+    },
+    [stopVoice]
+  );
 
   const returnToMap = useCallback(() => {
+    stopVoice();
     setActiveMinigameId(null);
     setMinigamePhase('intro');
     setCurrentScreen('MapaCostaRica');
     setShowPauseMenu(false);
     setShowCancelGameModal(false);
-  }, []);
+  }, [stopVoice]);
 
   const unlockAllStars = useCallback(() => {
     setProvinceLevelsState({
@@ -335,6 +341,8 @@ export function GameProvider({ children }) {
     );
   }, [currentLocation]);
 
+  const isGameplayPaused = Boolean(showPauseMenu || showCancelGameModal || showEndingModal);
+
   const value = {
     coins,
     addCoins,
@@ -370,6 +378,7 @@ export function GameProvider({ children }) {
     setShowCancelGameModal,
     showEndingModal,
     setShowEndingModal,
+    isGameplayPaused,
     unlockAllStars,
     exportSaveData,
     importSaveData

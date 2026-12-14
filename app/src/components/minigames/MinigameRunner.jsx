@@ -29,6 +29,9 @@ import {
   MascaradaGame,
   MountainBikeGame
 } from './HerediaMinigames';
+import MascaradaIntroScene from './MascaradaIntroScene';
+import MountainBikeIntroScene from './MountainBikeIntroScene';
+import DeliveringFlowersIntroScene from './DeliveringFlowersIntroScene';
 import {
   SanatorioDuranGame,
   VolcanoesControlGame,
@@ -64,7 +67,8 @@ export default function MinigameRunner() {
     addCoins,
     registerMinigameProgress,
     provinceLevels,
-    returnToMap
+    returnToMap,
+    isGameplayPaused
   } = useGame();
 
   const { playMusic, playSfx, playVoice, stopVoice } = useAudio();
@@ -169,6 +173,11 @@ export default function MinigameRunner() {
       playSfx(37);
     }
 
+    if (res?.returnToMapImmediately) {
+      exitMinigameToMap();
+      return;
+    }
+
     setResultData({
       won,
       coinsEarned,
@@ -193,7 +202,8 @@ export default function MinigameRunner() {
       character,
       onComplete: handleMinigameComplete,
       playSfx,
-      playVoiceover
+      playVoiceover,
+      isGameplayPaused: Boolean(isGameplayPaused || showInstructionsModal)
     };
 
     switch (minigame.id) {
@@ -277,7 +287,22 @@ export default function MinigameRunner() {
   return (
     <div className="relative w-full h-full flex flex-col bg-slate-950 overflow-hidden select-none">
       {/* PHASE 1: INTERACTIVE _INTRO SCREEN (Fungus.Say + Voiceover + Instructions) */}
-      {phase === 'intro' && (
+      {phase === 'intro' && minigame.id === 'HD_Entregar_Flores' && (
+        <DeliveringFlowersIntroScene character={character} onComplete={handleStartPlay} />
+      )}
+
+      {phase === 'intro' && minigame.id === 'HD_Mascarada' && (
+        <MascaradaIntroScene character={character} onComplete={handleStartPlay} />
+      )}
+
+      {phase === 'intro' && minigame.id === 'HD_Mountainbike' && (
+        <MountainBikeIntroScene character={character} onComplete={handleStartPlay} />
+      )}
+
+      {phase === 'intro' &&
+        minigame.id !== 'HD_Entregar_Flores' &&
+        minigame.id !== 'HD_Mascarada' &&
+        minigame.id !== 'HD_Mountainbike' && (
         <div className="relative w-full h-full flex flex-col justify-between p-4 bg-gradient-to-br from-slate-950 via-[#122b44] to-emerald-950 text-white overflow-y-auto">
           {/* Top Header */}
           <div className="flex items-center justify-between gap-3 border-b border-white/15 pb-2.5">
@@ -439,7 +464,10 @@ export default function MinigameRunner() {
       {/* PHASE 2: ACTIVE PLAYABLE MINIGAME */}
       {phase === 'play' && (
         <div className="relative w-full h-full flex flex-col overflow-hidden">
-          {/* Compact Sub-bar for Instructions, Replay Intro and Restart */}
+          {/* Compact Sub-bar for Instructions, Replay Intro and Restart (hidden on 1:1 Canvas minigames) */}
+          {minigame.id !== 'HD_Entregar_Flores' &&
+            minigame.id !== 'HD_Mountainbike' &&
+            minigame.id !== 'HD_Mascarada' && (
           <div className="flex items-center justify-between px-3 py-1 bg-slate-900 border-b border-white/15 text-xs text-white z-20">
             <div className="flex items-center gap-2">
               <span className="font-display text-amber-300">{displayTitle}</span>
@@ -467,6 +495,7 @@ export default function MinigameRunner() {
               </button>
             </div>
           </div>
+          )}
 
           {/* Playable Engine */}
           <div className="relative flex-1 overflow-hidden">

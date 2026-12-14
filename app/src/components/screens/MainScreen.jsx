@@ -12,7 +12,7 @@ export default function MainScreen() {
   const { playMusic, playSfx } = useAudio();
 
   useEffect(() => {
-    playMusic(0); // audio/Tema del juego.m4a
+    playMusic(0); // audio/Tema_del_juego.m4a
   }, [playMusic]);
 
   const handleNewGame = () => {
@@ -38,7 +38,7 @@ export default function MainScreen() {
       {/* Centered Main Game Logo & Primary Action Buttons (1:1 Original Layout) */}
       <div className="flex flex-col items-center justify-center w-full max-w-2xl text-center">
         <img
-          src={assetUrl('sprites/Logo Costa Rica Final Grande.png')}
+          src={assetUrl('sprites/Logo_Costa_Rica_Final_Grande.png')}
           alt="Costa Rica Pura Vida in Many Ways"
           className="w-72 sm:w-96 md:w-[440px] max-h-[55vh] object-contain drop-shadow-[0_8px_18px_rgba(0,0,0,0.35)] mb-8"
           draggable={false}

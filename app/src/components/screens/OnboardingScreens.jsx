@@ -26,7 +26,7 @@ export function NewGameWarningScreen() {
     >
       <div className="max-w-xl w-full rounded-3xl border-4 border-sky-200/80 bg-sky-950/85 backdrop-blur-md p-8 text-center shadow-2xl">
         <img
-          src={assetUrl('sprites/Logo Costa Rica Final copy.png')}
+          src={assetUrl('sprites/Logo_Costa_Rica_Final_copy.png')}
           alt="Costa Rica"
           className="w-48 mx-auto mb-4 object-contain"
         />
@@ -192,7 +192,7 @@ export function SelecScreenDialogue() {
       <div className="flex items-end justify-center gap-8 sm:gap-16 my-auto py-4">
         <div className="flex flex-col items-center">
           <img
-            src={assetUrl('sprites/Daniel Taxi Driver.png')}
+            src={assetUrl('sprites/Daniel_Taxi_Driver.png')}
             alt="Daniel"
             className="h-40 sm:h-52 object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.7)]"
           />
@@ -216,7 +216,7 @@ export function SelecScreenDialogue() {
       {/* Fungus.Say Interactive Voiceover Dialogue Box */}
       <FungusDialogBox
         dialogues={conv.dialogues}
-        defaultNpcSprite="sprites/Daniel Taxi Driver.png"
+        defaultNpcSprite="sprites/Daniel_Taxi_Driver.png"
         defaultNpcName="Daniel"
         onComplete={() => navigateTo('AdventureStart')}
       />

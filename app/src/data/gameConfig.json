@@ -71,7 +71,7 @@
       "initialState": "000",
       "readyToDisplayEndingState": "111",
       "endingAlreadyDisplayedState": "222",
-      "rule": "When all 7 provinces (indices 0..6) reach \"111\" (all 21 minigames completed), GameControl.RegisterMinigameProgress sets avance[7].level (\"MapaCR\") from \"000\" to \"111\". On loading MapaCostaRica (level7), GameEnding.CheckEnding() detects \"111\", sets it to \"222\", saves to localStorage, shows Panel Ending, and plays music track 26 (Ganar (largo).m4a)."
+      "rule": "When all 7 provinces (indices 0..6) reach \"111\" (all 21 minigames completed), GameControl.RegisterMinigameProgress sets avance[7].level (\"MapaCR\") from \"000\" to \"111\". On loading MapaCostaRica (level7), GameEnding.CheckEnding() detects \"111\", sets it to \"222\", saves to localStorage, shows Panel Ending, and plays music track 26 (Ganar_largo.m4a)."
     }
   },
   "storageKeys": {
@@ -176,21 +176,21 @@
           "dialogAvatar": "sprites/Lisa.png",
           "mapPinAvatar": "sprites/Lisa_4.png",
           "topDownWalk": [
-            "sprites/Personaje Mujer_0.png",
-            "sprites/Personaje Mujer_1.png"
+            "sprites/Personaje_Mujer_0.png",
+            "sprites/Personaje_Mujer_1.png"
           ],
           "biking": "sprites/Personaje_Sprites_01_bici_0.png",
-          "diving": "sprites/Personaje_Sprites_02_snorkel 1_0.png"
+          "diving": "sprites/Personaje_Sprites_02_snorkel_1_0.png"
         },
         "selectScreenGreeting": "Lisa, Costa Rica it's a wonderful country, a lot of adventures waits!",
         "introVoiceOvers": [
           {
             "clipName": "MASTER MENU LISA 002",
-            "file": "audio/MASTER MENU LISA 002.m4a"
+            "file": "audio/MASTER_MENU_LISA_002.m4a"
           },
           {
             "clipName": "MASTER MENU LISA 003",
-            "file": "audio/MASTER MENU LISA 003.m4a"
+            "file": "audio/MASTER_MENU_LISA_003.m4a"
           }
         ]
       },
@@ -210,8 +210,8 @@
         "sprites": {
           "portrait": "sprites/mike_portrait.png",
           "fullBodySelect": "sprites/Mike_1.png",
-          "dialogAvatarRight": "sprites/Mike Smith Right.png",
-          "dialogAvatarLeft": "sprites/Mike Smith Left.png",
+          "dialogAvatarRight": "sprites/Mike_Smith_Right.png",
+          "dialogAvatarLeft": "sprites/Mike_Smith_Left.png",
           "mapPinAvatar": "sprites/Mike_4.png",
           "topDownWalk": [
             "sprites/Personaje_0.png",
@@ -224,11 +224,11 @@
         "introVoiceOvers": [
           {
             "clipName": "MASTER MENU MIKE 002",
-            "file": "audio/MASTER MENU MIKE 002.m4a"
+            "file": "audio/MASTER_MENU_MIKE_002.m4a"
           },
           {
             "clipName": "MASTER MENU MIKE OO3",
-            "file": "audio/MASTER MENU MIKE OO3.m4a"
+            "file": "audio/MASTER_MENU_MIKE_OO3.m4a"
           }
         ]
       }
@@ -238,15 +238,15 @@
         "id": "daniel",
         "name": "Daniel",
         "role": "Costa Rican Taxi Driver & Main Tour Guide",
-        "sprite": "sprites/Daniel Taxi Driver.png",
+        "sprite": "sprites/Daniel_Taxi_Driver.png",
         "introVoiceOvers": [
           {
             "clipName": "MASTER MENU DANIEL 001",
-            "file": "audio/MASTER MENU DANIEL 001.m4a"
+            "file": "audio/MASTER_MENU_DANIEL_001.m4a"
           },
           {
             "clipName": "MASTER MENU DANIEL 002",
-            "file": "audio/MASTER MENU DANIEL 002.m4a"
+            "file": "audio/MASTER_MENU_DANIEL_002.m4a"
           }
         ]
       },
@@ -254,43 +254,43 @@
         "id": "maria_coffee",
         "name": "María",
         "role": "Coffee Farm Host (San José)",
-        "sprite": "sprites/Maria Coffee.png"
+        "sprite": "sprites/Maria_Coffee.png"
       },
       {
         "id": "daniela_rose",
         "name": "Daniela",
         "role": "Flower Shop Owner (Heredia)",
-        "sprite": "sprites/Floristeria Daniela Rose.png"
+        "sprite": "sprites/Floristeria_Daniela_Rose.png"
       },
       {
         "id": "manuel_fernandez",
         "name": "Manuel",
         "role": "Masquerade Host (Heredia)",
-        "sprite": "sprites/Local Manuel Fernandez.png"
+        "sprite": "sprites/Local_Manuel_Fernandez.png"
       },
       {
         "id": "miguel_gutierrez",
         "name": "Miguel",
         "role": "Park Ranger (Cartago Volcanoes)",
-        "sprite": "sprites/Guarda parques Miguel Gutierrez.png"
+        "sprite": "sprites/Guarda_parques_Miguel_Gutierrez.png"
       },
       {
         "id": "ester_guevara",
         "name": "Ester",
         "role": "Park Ranger (Barra Honda, Guanacaste)",
-        "sprite": "sprites/Guarda parques Ester Guevara.png"
+        "sprite": "sprites/Guarda_parques_Ester_Guevara.png"
       },
       {
         "id": "luis_araya",
         "name": "Luis",
         "role": "Churchill Vendor (Puntarenas)",
-        "sprite": "sprites/Copero Luis Araya.png"
+        "sprite": "sprites/Copero_Luis_Araya.png"
       },
       {
         "id": "ana_cambronero",
         "name": "Ana",
         "role": "Sea Turtle Conservationist (Limón)",
-        "sprite": "sprites/Conservacionista Ana Cambronero.png"
+        "sprite": "sprites/Conservacionista_Ana_Cambronero.png"
       }
     ]
   },
@@ -334,7 +334,7 @@
       {
         "index": 0,
         "name": "Tema del juego",
-        "file": "audio/Tema del juego.m4a",
+        "file": "audio/Tema_del_juego.m4a",
         "durationSeconds": 56.1863,
         "frequency": 44100,
         "channels": 2
@@ -342,7 +342,7 @@
       {
         "index": 1,
         "name": "Tema del juego 2",
-        "file": "audio/Tema del juego 2.m4a",
+        "file": "audio/Tema_del_juego_2.m4a",
         "durationSeconds": 83.5835,
         "frequency": 44100,
         "channels": 2
@@ -350,7 +350,7 @@
       {
         "index": 2,
         "name": "San Jose - Finca cafetalera",
-        "file": "audio/San Jose - Finca cafetalera.m4a",
+        "file": "audio/San_Jose_-_Finca_cafetalera.m4a",
         "durationSeconds": 145.1116,
         "frequency": 44100,
         "channels": 2
@@ -358,7 +358,7 @@
       {
         "index": 3,
         "name": "San Jose - Museo del Oro",
-        "file": "audio/San Jose - Museo del Oro.m4a",
+        "file": "audio/San_Jose_-_Museo_del_Oro.m4a",
         "durationSeconds": 157.0235,
         "frequency": 44100,
         "channels": 2
@@ -366,7 +366,7 @@
       {
         "index": 4,
         "name": "San Jose - Rafting",
-        "file": "audio/San Jose - Rafting.m4a",
+        "file": "audio/San_Jose_-_Rafting.m4a",
         "durationSeconds": 68.6686,
         "frequency": 44100,
         "channels": 2
@@ -374,7 +374,7 @@
       {
         "index": 5,
         "name": "Heredia - Reparto de flores",
-        "file": "audio/Heredia - Reparto de flores.m4a",
+        "file": "audio/Heredia_-_Reparto_de_flores.m4a",
         "durationSeconds": 136.0025,
         "frequency": 44100,
         "channels": 2
@@ -382,7 +382,7 @@
       {
         "index": 6,
         "name": "Heredia - Mascarada 2",
-        "file": "audio/Heredia - Mascarada 2.m4a",
+        "file": "audio/Heredia_-_Mascarada_2.m4a",
         "durationSeconds": 14.302,
         "frequency": 44100,
         "channels": 2
@@ -390,7 +390,7 @@
       {
         "index": 7,
         "name": "Heredia - Mountain Bike",
-        "file": "audio/Heredia - Mountain Bike.m4a",
+        "file": "audio/Heredia_-_Mountain_Bike.m4a",
         "durationSeconds": 58.3583,
         "frequency": 44100,
         "channels": 2
@@ -406,7 +406,7 @@
       {
         "index": 9,
         "name": "Guanacaste - Surf",
-        "file": "audio/Guanacaste - Surf.m4a",
+        "file": "audio/Guanacaste_-_Surf.m4a",
         "durationSeconds": 67.2338,
         "frequency": 44100,
         "channels": 2
@@ -414,7 +414,7 @@
       {
         "index": 10,
         "name": "Guanacaste - Barra Honda",
-        "file": "audio/Guanacaste - Barra Honda.m4a",
+        "file": "audio/Guanacaste_-_Barra_Honda.m4a",
         "durationSeconds": 79.3793,
         "frequency": 44100,
         "channels": 2
@@ -422,7 +422,7 @@
       {
         "index": 11,
         "name": "Sanatorio_mix Final",
-        "file": "audio/Sanatorio_mix Final.m4a",
+        "file": "audio/Sanatorio_mix_Final.m4a",
         "durationSeconds": 150.048,
         "frequency": 44100,
         "channels": 2
@@ -430,7 +430,7 @@
       {
         "index": 12,
         "name": "Cartago - Volcanes",
-        "file": "audio/Cartago - Volcanes.m4a",
+        "file": "audio/Cartago_-_Volcanes.m4a",
         "durationSeconds": 66.2995,
         "frequency": 44100,
         "channels": 2
@@ -438,7 +438,7 @@
       {
         "index": 13,
         "name": "Sanatorio_mix Final",
-        "file": "audio/Sanatorio_mix Final.m4a",
+        "file": "audio/Sanatorio_mix_Final.m4a",
         "durationSeconds": 150.048,
         "frequency": 44100,
         "channels": 2
@@ -446,7 +446,7 @@
       {
         "index": 14,
         "name": "Limon - Cocinar",
-        "file": "audio/Limon - Cocinar.m4a",
+        "file": "audio/Limon_-_Cocinar.m4a",
         "durationSeconds": 110.4436,
         "frequency": 44100,
         "channels": 2
@@ -454,7 +454,7 @@
       {
         "index": 15,
         "name": "Limon - Tortuguero",
-        "file": "audio/Limon - Tortuguero.m4a",
+        "file": "audio/Limon_-_Tortuguero.m4a",
         "durationSeconds": 69.9032,
         "frequency": 44100,
         "channels": 2
@@ -462,7 +462,7 @@
       {
         "index": 16,
         "name": "Limon - Desove",
-        "file": "audio/Limon - Desove.m4a",
+        "file": "audio/Limon_-_Desove.m4a",
         "durationSeconds": 100.8051,
         "frequency": 44100,
         "channels": 2
@@ -470,7 +470,7 @@
       {
         "index": 17,
         "name": "Alajuela - Correr",
-        "file": "audio/Alajuela - Correr.m4a",
+        "file": "audio/Alajuela_-_Correr.m4a",
         "durationSeconds": 82.3489,
         "frequency": 44100,
         "channels": 2
@@ -478,7 +478,7 @@
       {
         "index": 18,
         "name": "Alajuela - Bicicleta",
-        "file": "audio/Alajuela - Bicicleta.m4a",
+        "file": "audio/Alajuela_-_Bicicleta.m4a",
         "durationSeconds": 82.3489,
         "frequency": 44100,
         "channels": 2
@@ -486,7 +486,7 @@
       {
         "index": 19,
         "name": "Alajuela - Nadar",
-        "file": "audio/Alajuela - Nadar.m4a",
+        "file": "audio/Alajuela_-_Nadar.m4a",
         "durationSeconds": 82.3489,
         "frequency": 44100,
         "channels": 2
@@ -494,7 +494,7 @@
       {
         "index": 20,
         "name": "Puntarenas - Manuel Antonio",
-        "file": "audio/Puntarenas - Manuel Antonio.m4a",
+        "file": "audio/Puntarenas_-_Manuel_Antonio.m4a",
         "durationSeconds": 61.4948,
         "frequency": 44100,
         "channels": 2
@@ -502,7 +502,7 @@
       {
         "index": 21,
         "name": "Puntarenas -Churchill",
-        "file": "audio/Puntarenas -Churchill.m4a",
+        "file": "audio/Puntarenas_-Churchill.m4a",
         "durationSeconds": 72.072,
         "frequency": 44100,
         "channels": 2
@@ -510,7 +510,7 @@
       {
         "index": 22,
         "name": "Puntarenas - Tarcoles",
-        "file": "audio/Puntarenas - Tarcoles.m4a",
+        "file": "audio/Puntarenas_-_Tarcoles.m4a",
         "durationSeconds": 59.1591,
         "frequency": 44100,
         "channels": 2
@@ -518,7 +518,7 @@
       {
         "index": 23,
         "name": "Credits Costa Rica Pura Vida",
-        "file": "audio/Credits Costa Rica Pura Vida.m4a",
+        "file": "audio/Credits_Costa_Rica_Pura_Vida.m4a",
         "durationSeconds": 139.7062,
         "frequency": 44100,
         "channels": 2
@@ -526,7 +526,7 @@
       {
         "index": 24,
         "name": "Ganar (corto)",
-        "file": "audio/Ganar (corto).m4a",
+        "file": "audio/Ganar_corto.m4a",
         "durationSeconds": 8.0747,
         "frequency": 44100,
         "channels": 2
@@ -534,7 +534,7 @@
       {
         "index": 25,
         "name": "Perder (corto)",
-        "file": "audio/Perder (corto).m4a",
+        "file": "audio/Perder_corto.m4a",
         "durationSeconds": 9.7431,
         "frequency": 44100,
         "channels": 2
@@ -542,7 +542,7 @@
       {
         "index": 26,
         "name": "Ganar (largo)",
-        "file": "audio/Ganar (largo).m4a",
+        "file": "audio/Ganar_largo.m4a",
         "durationSeconds": 40.0734,
         "frequency": 44100,
         "channels": 2
@@ -550,7 +550,7 @@
       {
         "index": 27,
         "name": "Perder (largo)",
-        "file": "audio/Perder (largo).m4a",
+        "file": "audio/Perder_largo.m4a",
         "durationSeconds": 48.0814,
         "frequency": 44100,
         "channels": 2
@@ -640,7 +640,7 @@
       {
         "index": 40,
         "name": "Camara V4",
-        "file": "audio/Camara V4.m4a",
+        "file": "audio/Camara_V4.m4a",
         "durationSeconds": 1.8131,
         "frequency": 44100,
         "channels": 2
@@ -680,7 +680,7 @@
       {
         "index": 45,
         "name": "Motor Bote",
-        "file": "audio/Motor Bote.m4a",
+        "file": "audio/Motor_Bote.m4a",
         "durationSeconds": 5,
         "frequency": 44100,
         "channels": 2
@@ -704,7 +704,7 @@
       {
         "index": 48,
         "name": "welcome alajuela male",
-        "file": "audio/welcome alajuela male.m4a",
+        "file": "audio/welcome_alajuela_male.m4a",
         "durationSeconds": 1.5451,
         "frequency": 44100,
         "channels": 2
@@ -712,7 +712,7 @@
       {
         "index": 49,
         "name": "welcome alajuela fem",
-        "file": "audio/welcome alajuela fem.m4a",
+        "file": "audio/welcome_alajuela_fem.m4a",
         "durationSeconds": 1.6395,
         "frequency": 44100,
         "channels": 2
@@ -720,7 +720,7 @@
       {
         "index": 50,
         "name": "welcome to cartago male",
-        "file": "audio/welcome to cartago male.m4a",
+        "file": "audio/welcome_to_cartago_male.m4a",
         "durationSeconds": 1.406,
         "frequency": 44100,
         "channels": 2
@@ -728,7 +728,7 @@
       {
         "index": 51,
         "name": "welcome to cartago fem",
-        "file": "audio/welcome to cartago fem.m4a",
+        "file": "audio/welcome_to_cartago_fem.m4a",
         "durationSeconds": 1.5898,
         "frequency": 44100,
         "channels": 2
@@ -736,7 +736,7 @@
       {
         "index": 52,
         "name": "welcome san jose male",
-        "file": "audio/welcome san jose male.m4a",
+        "file": "audio/welcome_san_jose_male.m4a",
         "durationSeconds": 1.401,
         "frequency": 44100,
         "channels": 2
@@ -744,7 +744,7 @@
       {
         "index": 53,
         "name": "welcome san jose fem",
-        "file": "audio/welcome san jose fem.m4a",
+        "file": "audio/welcome_san_jose_fem.m4a",
         "durationSeconds": 1.5699,
         "frequency": 44100,
         "channels": 2
@@ -752,7 +752,7 @@
       {
         "index": 54,
         "name": "welcome puntarenas male",
-        "file": "audio/welcome puntarenas male.m4a",
+        "file": "audio/welcome_puntarenas_male.m4a",
         "durationSeconds": 1.9277,
         "frequency": 44100,
         "channels": 2
@@ -760,7 +760,7 @@
       {
         "index": 55,
         "name": "welcome puntarenas fem",
-        "file": "audio/welcome puntarenas fem.m4a",
+        "file": "audio/welcome_puntarenas_fem.m4a",
         "durationSeconds": 1.5898,
         "frequency": 44100,
         "channels": 2
@@ -768,7 +768,7 @@
       {
         "index": 56,
         "name": "welcome limon male",
-        "file": "audio/welcome limon male.m4a",
+        "file": "audio/welcome_limon_male.m4a",
         "durationSeconds": 1.4507,
         "frequency": 44100,
         "channels": 2
@@ -776,7 +776,7 @@
       {
         "index": 57,
         "name": "welcome limon fem",
-        "file": "audio/welcome limon fem.m4a",
+        "file": "audio/welcome_limon_fem.m4a",
         "durationSeconds": 1.3911,
         "frequency": 44100,
         "channels": 2
@@ -784,7 +784,7 @@
       {
         "index": 58,
         "name": "welcome heredia male",
-        "file": "audio/welcome heredia male.m4a",
+        "file": "audio/welcome_heredia_male.m4a",
         "durationSeconds": 1.4308,
         "frequency": 44100,
         "channels": 2
@@ -792,7 +792,7 @@
       {
         "index": 59,
         "name": "welcome heredia fem",
-        "file": "audio/welcome heredia fem.m4a",
+        "file": "audio/welcome_heredia_fem.m4a",
         "durationSeconds": 1.6097,
         "frequency": 44100,
         "channels": 2
@@ -800,7 +800,7 @@
       {
         "index": 60,
         "name": "welcome guanacaste male",
-        "file": "audio/welcome guanacaste male.m4a",
+        "file": "audio/welcome_guanacaste_male.m4a",
         "durationSeconds": 1.5923,
         "frequency": 44100,
         "channels": 2
@@ -808,7 +808,7 @@
       {
         "index": 61,
         "name": "welcome guanacaste fem",
-        "file": "audio/welcome guanacaste fem.m4a",
+        "file": "audio/welcome_guanacaste_fem.m4a",
         "durationSeconds": 1.6892,
         "frequency": 44100,
         "channels": 2
@@ -913,7 +913,7 @@
       "sceneName": "Main",
       "musicIndex": 0,
       "backgroundSprite": "sprites/fondo.png",
-      "logoSprite": "sprites/Logo Costa Rica Final Grande.png",
+      "logoSprite": "sprites/Logo_Costa_Rica_Final_Grande.png",
       "buttonSprite": "sprites/boton_2.png",
       "buttons": [
         {
@@ -1018,7 +1018,7 @@
         "coinIconSprite": "sprites/es-moneda.png",
         "dollIconSprite": "sprites/doll-icon.png",
         "logIconSprite": "sprites/logicon.png",
-        "basketIconSprite": "sprites/Tilemap_cafetal_32x32 V2_44.png",
+        "basketIconSprite": "sprites/Tilemap_cafetal_32x32_V2_44.png",
         "flowerIconSprite": "sprites/flores.png",
         "deliveriesLabel": "Deliveries:"
       },
@@ -1047,7 +1047,7 @@
           {
             "id": "Opciones",
             "label": "Options",
-            "icon": "sprites/icono_creditos copy.png",
+            "icon": "sprites/icono_creditos_copy.png",
             "targetSceneIndex": 10
           },
           {
@@ -1072,7 +1072,7 @@
       },
       "loadingScreen": {
         "label": "Loading",
-        "logoSprite": "sprites/Logo Costa Rica Final copy.png",
+        "logoSprite": "sprites/Logo_Costa_Rica_Final_copy.png",
         "backgroundSprite": "sprites/fondo.png"
       },
       "gameEndingModal": {
@@ -1080,7 +1080,7 @@
         "buttonLabel": "Credits",
         "targetSceneIndex": 9,
         "musicIndex": 26,
-        "musicFile": "audio/Ganar (largo).m4a",
+        "musicFile": "audio/Ganar_largo.m4a",
         "starSprites": {
           "left": "sprites/star_left.png",
           "center": "sprites/star_center.png",

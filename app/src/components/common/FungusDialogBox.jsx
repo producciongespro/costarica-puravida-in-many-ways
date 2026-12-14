@@ -5,17 +5,17 @@ import { useGame } from '../../context/GameContext';
 import { assetUrl } from '../../utils/assetUrl';
 
 const SPEAKER_SPRITES = {
-  daniel: 'sprites/Daniel Taxi Driver.png',
-  'maría': 'sprites/Maria Coffee.png',
-  maria: 'sprites/Maria Coffee.png',
-  daniela: 'sprites/Floristeria Daniela Rose.png',
-  manuel: 'sprites/Local Manuel Fernandez.png',
-  miguel: 'sprites/Guarda parques Miguel Gutierrez.png',
-  ester: 'sprites/Guarda parques Ester Guevara.png',
-  luis: 'sprites/Copero Luis Araya.png',
-  ana: 'sprites/Conservacionista Ana Cambronero.png',
-  sara: 'sprites/Conservacionista Ana Cambronero.png',
-  'park ranger': 'sprites/Guarda parques 1_0.png',
+  daniel: 'sprites/Daniel_Taxi_Driver.png',
+  'maría': 'sprites/Maria_Coffee.png',
+  maria: 'sprites/Maria_Coffee.png',
+  daniela: 'sprites/Floristeria_Daniela_Rose.png',
+  manuel: 'sprites/Local_Manuel_Fernandez.png',
+  miguel: 'sprites/Guarda_parques_Miguel_Gutierrez.png',
+  ester: 'sprites/Guarda_parques_Ester_Guevara.png',
+  luis: 'sprites/Copero_Luis_Araya.png',
+  ana: 'sprites/Conservacionista_Ana_Cambronero.png',
+  sara: 'sprites/Conservacionista_Ana_Cambronero.png',
+  'park ranger': 'sprites/Guarda_parques_1_0.png',
   lisa: 'sprites/lisa_portrait.png',
   mike: 'sprites/mike_portrait.png'
 };
@@ -137,7 +137,7 @@ export default function FungusDialogBox({
     currentLine.portraitSprite ||
     (isPlayerSpeaking
       ? characterData.sprites?.portrait
-      : SPEAKER_SPRITES[speakerLower] || defaultNpcSprite || 'sprites/Daniel Taxi Driver.png');
+      : SPEAKER_SPRITES[speakerLower] || defaultNpcSprite || 'sprites/Daniel_Taxi_Driver.png');
 
   const handleNext = () => {
     playSfx(38); // button.m4a

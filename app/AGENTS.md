@@ -42,3 +42,24 @@ La nueva aplicación reconstruida debe cumplir estrictamente con el siguiente st
 | **4** | `gameplay-analyst` | **Analista Funcional y Modelador JSON** | Documentar el GDD inverso pantalla por pantalla y estructurar todos los datos pedagógicos (provincias, atractivos, diálogos, preguntas, minijuegos) en esquemas **JSON** limpios. |
 | **5** | `lead-reconstructor` | **Arquitecto React + JS + Vite + Tailwind + JSON** | Construir la aplicación web moderna utilizando el stack acordado, integrando los assets originales recuperados y los motores de minijuegos alimentados por JSON. |
 | **6** | `qa-documenter` | **Auditor de Paridad 1:1 y Documentación** | Auditar que la experiencia visual, sonora, funcional y pedagógica iguale o supere al original de 2018, manteniendo actualizada la Única Fuente de Verdad en `app/docs/`. |
+
+
+---
+
+## Estándar Obligatorio de Assets, Contratos Globales y QA (Cero Parches)
+
+1. **Nombres de archivos 100% ASCII seguros (`[a-zA-Z0-9._-]`) en los 4 directorios de assets:**
+   * Ningún archivo en `app/public/assets/{audio,sprites,textures,fonts}/` puede contener espacios, comas `,`, tildes, `ñ`, paréntesis `()`, comillas ni bytes corruptos.
+   * Los **1,667 assets** (422 audios, 896 sprites, 334 texturas, 15 fuentes) están estandarizados mediante `app/reverse_engineering/standardize_audio_assets.mjs` y `app/reverse_engineering/standardize_all_assets.mjs`.
+2. **Contrato global de Pausa de Gameplay (`isGameplayPaused`):**
+   * Todo minijuego (Canvas 2D o React) **debe** consumir `isGameplayPaused` (prop inyectada por `MinigameRunner.jsx` o directamente desde `useGame()` en `GameContext.jsx`).
+   * Mientras `isGameplayPaused === true` (pausa, modal de salida `X`, fin de juego o instrucciones), el motor debe congelar `update(dt)`, timers, animaciones, typewriter y entradas de teclado/clic, limpiando el estado de teclas presionadas.
+   * Los modales globales (`GlobalModals.jsx`) deben soportar cierre rápido con la tecla `Escape`.
+3. **Contrato global de Voces Multi-Clip Cancelables (`playVoice` / `stopVoice`):**
+   * `playVoice(fileOrArray, onEndedCallback)` en `AudioContext.jsx` soporta nativamente un string, objeto `{ file }` o un array secuencial `string[]` con token de cancelación (`voiceSeqIdRef`). Nunca implementar colas recursivas locales dentro de un minijuego.
+   * Las transiciones globales de navegación (`navigateTo`, `launchMinigame`, `returnToMap` en `GameContext.jsx`) invocan `stopVoice()` automáticamente para impedir que las voces sigan sonando al salir de un minijuego.
+4. **Verificación obligatoria antes de dar cualquier cambio por listo:**
+   * Auditar 100% cumplimiento ASCII y 0 enlaces rotos ejecutando `node app/reverse_engineering/verify_all_assets_qa.mjs` (cubre los 1,667 assets y todas las referencias estáticas y dinámicas en `app/src/` y `app/index.html`).
+   * Compilar `npm run build` en `app/` con **0 errores** antes de entregar cambios al usuario.
+5. **Componentes globales primero:**
+   * Modales, HUD, controles de audio y utilidades compartidas (`GlobalModals.jsx`, `GameContext.jsx`, `AudioContext.jsx`, `MinigameRunner.jsx`, `assetUrl.js`) deben corregirse de forma global para los 21 minijuegos, nunca parcheando por minijuego.

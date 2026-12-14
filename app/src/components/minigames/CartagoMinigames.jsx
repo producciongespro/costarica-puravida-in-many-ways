@@ -13,7 +13,7 @@ export function SanatorioDuranGame({ minigame, character, onComplete, playSfx, p
       id: 0,
       room: 'Wing 1: Entrance Pavilion (Founded 1918)',
       icon: '🏥',
-      audio: 'audio/Sanatorio Duran Locutor 001 MASC.m4a',
+      audio: 'audio/Sanatorio_Duran_Locutor_001_MASC.m4a',
       prompt:
         'You enter the historic Sanatorio Carlos Durán, founded in 1918 on the slopes of Irazú Volcano. Why did Dr. Carlos Durán Cartín establish this hospital here?',
       options: [
@@ -27,7 +27,7 @@ export function SanatorioDuranGame({ minigame, character, onComplete, playSfx, p
       id: 1,
       room: 'Wing 2: The Pediatric Hall & The Lost Doll',
       icon: '🪆',
-      audio: 'audio/Sanatorio Duran Fantasma 1 001 Fem.m4a',
+      audio: 'audio/Sanatorio_Duran_Fantasma_1_001_Fem.m4a',
       prompt:
         'A friendly voice whispers in the corridor: "Could you help me find my doll?" Where is the antique porcelain doll hidden in this room?',
       options: [
@@ -41,7 +41,7 @@ export function SanatorioDuranGame({ minigame, character, onComplete, playSfx, p
       id: 2,
       room: 'Wing 3: The Solarium & Hide-and-Seek',
       icon: '🔦',
-      audio: 'audio/Sanatorio Duran Fantasma 1 006 Fem.m4a',
+      audio: 'audio/Sanatorio_Duran_Fantasma_1_006_Fem.m4a',
       prompt:
         '"Thank you for finding my doll! Now let us play hide and seek!" Your flashlight flickers (lightsOff). Which numbered door leads safely to the Solarium?',
       options: [
